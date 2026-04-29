@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lanzarote Portfolio</title>
+    <style>
+        /* RESET & VARIABILI */
+        :root {
+            --gutter: 10px;
+            --margin: 10px;
+            --font-size: 6pt;
+            --footer-height: 0px; 
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        /* --- SCROLL MAGNETICO --- */
+        html.snap-scroll {
+            scroll-snap-type: y mandatory;
+            /* La calamita centrerà l'immagine calcolando lo spazio esatto tra il footer e il top dello schermo */
+            scroll-padding-bottom: var(--footer-height);
+            scroll-padding-top: var(--margin);
+        }
+
+        body {
+            font-family: "Courier New", Courier, monospace;
+            font-size: var(--font-size);
+            line-height: 1.2; 
+            background-color: #ffffff;
+            color: #000;
+            margin: var(--margin) var(--margin) 0 var(--margin);
+            overflow-y: scroll; 
+            /* Disattiva l'ancoraggio nativo del browser che causa i salti incontrollati su smartphone */
+            overflow-anchor: none; 
+        }
+
+        body.view-scroll { cursor: pointer; }
+        body.view-scroll .photo-wrapper, 
+        body.view-scroll footer { cursor: default; }
+
+        .wrapper { width: 100%; }
+
+        /* GRIGLIA BASE */
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: var(--gutter);
+            width: 100%;
+        }
+
+        main { width: 100%; min-height: 100vh; }
+
+        /* =========================================
+           GRIGLIA FOTO (Grid & Scroll)
+           ========================================= */
+        #gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(12, 1fr);
+            gap: var(--gutter);
+            width: 100%;
+        }
+
+        .photo-wrapper {
+            width: 100%;
+            aspect-ratio: 4 / 6;
+            background-color: #f4f4f4; 
+            position: relative;
+            overflow: hidden; 
+            -webkit-tap-highlight-color: transparent; 
+        }
+
+        .photo-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; 
+            display: block;
+        }
+
+        /* --- EFFETTO ALONE QUADTONE (ORGANICO) --- */
+        .tritone-overlay {
+            position: absolute;
+            top: 0; left: 0;
+            filter: url(#tritone-map);
+            opacity: var(--final-opacity, 0); 
+            pointer-events: none; 
+            z-index: 2;
+        }
+
+        /* --- STATO 1: GRID VIEW --- */
+        body.view-grid .photo-wrapper {
+            grid-column: span 1; 
+            cursor: zoom-in;
+        }
+        
+        body.view-grid .photo-wrapper:hover .photo-img:not(.tritone-overlay) { 
+            opacity: 0.8; 
+        }
+
+        /* --- STATO 2: SCROLL VIEW --- */
+        body.view-scroll .photo-wrapper {
+            grid-column: 1 / span 4; 
+            /* Calamita OBBLIGATORIA esattamente al CENTRO */
+            scroll-snap-align: center; 
+            scroll-snap-stop: always; 
+        }
+
+        /* --- STATO 3: ABOUT VIEW --- */
+        #about-section { display: none; }
+
+        .about-text {
+            grid-column: 1 / span 6; 
+            font-size: 18pt;
+            line-height: 1; 
+        }
+
+        body.view-about #about-section { display: grid; }
+        body.view-about #gallery-grid { display: none; }
+
+        /* =========================================
+           FOOTER FISSO & NAVIGAZIONE
+           ========================================= */
+        footer {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%; 
+            background-color: #ffffff;
+            padding: 10px var(--margin);
+            z-index: 100;
+        }
+
+        .footer-block { grid-column: span 2; display: flex; flex-direction: column; }
+        .info-grid { display: grid; grid-template-columns: max-content 1fr; column-gap: 15px; }
+        .empty-line { height: 1.2em; }
+
+        .nav-menu { text-align: right; display: flex; flex-direction: column; align-items: flex-end; }
+        .nav-btn { cursor: pointer; }
+        .nav-btn:hover { opacity: 0.5; }
+        .active-nav { text-decoration: underline; }
+
+        .color-row { display: flex; width: 100%; height: 0.72em; height: 1cap; margin-top: 2px; }
+        .color-swatch { height: 100%; transition: width 0.3s ease; } 
+        .mt-large { margin-top: 2em; }
+
+        /* =========================================
+           RESPONSIVE MOBILE (Sotto 800px)
+           ========================================= */
+        @media (max-width: 800px) {
+            body.view-grid .photo-wrapper { grid-column: span 2; }
+            
+            body.view-scroll .photo-wrapper { 
+                grid-column: 1 / span 12; 
+                /* Riaffermiamo la calamita al centro in mobile per sicurezza */
+                scroll-snap-align: center; 
+            }
+            
+            .about-text { grid-column: 1 / span 12; font-size: 14pt; }
+
+            footer .grid-container { row-gap: 15px; }
+            .footer-block { grid-column: span 4; }
+
+            .info-grid { display: block; word-break: break-word; }
+            .info-grid span { display: inline; }
+            .info-grid .data-val::after { content: '\A'; white-space: pre; }
+            .empty-line { display: none; }
+            
+            .nav-menu { flex-direction: row; justify-content: space-between; width: 100%; padding-top: 5px; }
+
+            .tritone-overlay { display: none !important; }
+        }
+
+    </style>
+</head>
+<body class="view-grid">
+
+    <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+        <filter id="tritone-map">
+            <feColorMatrix type="matrix" values="0.2126 0.7152 0.0722 0 0  0.2126 0.7152 0.0722 0 0  0.2126 0.7152 0.0722 0 0  0 0 0 1 0" result="gray"/>
+            <feComponentTransfer color-interpolation-filters="sRGB">
+                <feFuncR type="table" tableValues="0.937 0.627 0.580 0.125"/>
+                <feFuncG type="table" tableValues="0.824 0.294 0.608 0.122"/>
+                <feFuncB type="table" tableValues="0.733 0.282 0.290 0.114"/>
+            </feComponentTransfer>
+        </filter>
+    </svg>
+
+    <main class="wrapper" id="main-content">
+        
+        <div class="grid-container" id="about-section">
+            <div class="about-text">
+                Ut la quam voles quiassequo te simet ad mos ius quiam iditatem non et, omnimus cillit, cus dolupide velliquis ate pelit dia naturit estiatiam rest, que ni aut alique ditatem quatectoria qui cuptae laborerro totatusam, arissit autem evernat aut dem il iniscias as que lab illorero velictem eri conseribusam quam enim nia nihita quod ut eveles arum quist int hil eostrumet hitatur rem velest quidelis esto es am saperae core conserspis nus inctotatur apel ilicia quam as quianda voluptatinte audaepratum cum harions edicilibus que net ut voluptat.
+                <div class="mt-large">
+                    IG:@iamth_avid<br>
+                    E-MAIL:davidthiam1@gmail.com
+                </div>
+            </div>
+        </div>
+
+        <div id="gallery-grid"></div>
+
+    </main>
+
+    <footer id="app-footer">
+        <div class="grid-container">
+            <div class="footer-block">
+                <div class="info-grid">
+                    <span>File name:</span><span class="data-val" id="f-name">Loading...</span>
+                    <span>Created:</span><span class="data-val" id="f-created">Loading...</span>
+                </div>
+                <div class="empty-line"></div>
+            </div>
+
+            <div class="footer-block">
+                <div class="info-grid">
+                    <span>Dimensions:</span><span class="data-val" id="f-dimensions">...</span>
+                    <span>Device make:</span><span class="data-val" id="f-make">...</span>
+                    <span>Device model:</span><span class="data-val" id="f-model">...</span>
+                </div>
+            </div>
+
+            <div class="footer-block">
+                <div class="info-grid">
+                    <span>Colour space:</span><span class="data-val" id="f-cspace">...</span>
+                    <span>Colour profile:</span><span class="data-val" id="f-cprofile">...</span>
+                    <span>Focal length:</span><span class="data-val" id="f-focal">...</span>
+                </div>
+            </div>
+
+            <div class="footer-block">
+                <div class="info-grid">
+                    <span>Alpha channel:</span><span class="data-val" id="f-alpha">...</span>
+                    <span>Metering mode:</span><span class="data-val" id="f-metering">...</span>
+                    <span>F number:</span><span class="data-val" id="f-fnumber">...</span>
+                </div>
+            </div>
+
+            <div class="footer-block">
+                <div class="info-grid">
+                    <span>Exposure program:</span><span class="data-val" id="f-exposure-prog">...</span>
+                    <span>Exposure time:</span><span class="data-val" id="f-exposure-time">...</span>
+                </div>
+                <div class="color-row" id="color-palette"></div>
+            </div>
+
+            <div class="footer-block nav-menu">
+                <div id="nav-grid" class="nav-btn active-nav">Grid</div>
+                <div id="nav-scroll" class="nav-btn">Scroll</div>
+                <div id="nav-about" class="nav-btn">About</div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // ==========================================
+        // 0. GESTIONE ORGANICA ALONE QUADTONE
+        // ==========================================
+        let lastMouseX = window.innerWidth / 2;
+        let lastMouseY = window.innerHeight / 2;
+        let isIdle = false;
+        let idleTimeout;
+        let globalEffectOpacity = 0; 
+        const HALO_RADIUS = 500; 
+
+        window.addEventListener('mousemove', (e) => {
+            lastMouseX = e.clientX;
+            lastMouseY = e.clientY;
+            triggerActivity();
+        });
+
+        window.addEventListener('scroll', () => {
+            if (window.innerWidth > 800) triggerActivity();
+        });
+
+        function triggerActivity() {
+            isIdle = false;
+            clearTimeout(idleTimeout);
+            idleTimeout = setTimeout(() => {
+                isIdle = true;
+            }, 2000); 
+        }
+        triggerActivity();
+
+        function animationLoop() {
+            if (window.innerWidth <= 800) {
+                requestAnimationFrame(animationLoop);
+                return;
+            }
+
+            if (isIdle) {
+                if (globalEffectOpacity < 1) globalEffectOpacity += 0.015;
+                if (globalEffectOpacity > 1) globalEffectOpacity = 1;
+            } else {
+                if (globalEffectOpacity > 0) globalEffectOpacity -= 0.04;
+                if (globalEffectOpacity < 0) globalEffectOpacity = 0;
+            }
+
+            if (globalEffectOpacity > 0) {
+                const wrappers = document.querySelectorAll('.photo-wrapper');
+                wrappers.forEach(wrapper => {
+                    const rect = wrapper.getBoundingClientRect();
+                    
+                    if(rect.bottom < -200 || rect.top > window.innerHeight + 200) {
+                        wrapper.style.setProperty('--final-opacity', 0);
+                        return;
+                    }
+
+                    let isHovered = (
+                        lastMouseX >= rect.left && lastMouseX <= rect.right &&
+                        lastMouseY >= rect.top && lastMouseY <= rect.bottom
+                    );
+
+                    if (isHovered) {
+                        wrapper.style.setProperty('--final-opacity', 0);
+                    } else {
+                        const imgCenterX = rect.left + rect.width / 2;
+                        const imgCenterY = rect.top + rect.height / 2;
+                        const dx = imgCenterX - lastMouseX;
+                        const dy = imgCenterY - lastMouseY;
+                        const distance = Math.sqrt(dx*dx + dy*dy);
+
+                        let spatialIntensity = distance / HALO_RADIUS;
+                        if (spatialIntensity > 1) spatialIntensity = 1;
+                        
+                        spatialIntensity = Math.pow(spatialIntensity, 1.5);
+                        let finalOpacity = spatialIntensity * globalEffectOpacity;
+                        wrapper.style.setProperty('--final-opacity', finalOpacity);
+                    }
+                });
+            } else {
+                const wrappers = document.querySelectorAll('.photo-wrapper');
+                wrappers.forEach(w => w.style.setProperty('--final-opacity', 0));
+            }
+            requestAnimationFrame(animationLoop);
+        }
+        requestAnimationFrame(animationLoop);
+
+        // ==========================================
+        // 1. GESTIONE SCROLL PERSONALIZZATO
+        // ==========================================
+        function scrollToCustomCenter(element, behavior = 'auto') {
+            // Ricalcolo sincrono dell'altezza per essere sicuri che la griglia si sia aggiornata
+            element.offsetHeight; 
+
+            const footerHeight = document.getElementById('app-footer').offsetHeight;
+            const visibleViewportHeight = window.innerHeight - footerHeight;
+            
+            const elementTop = element.getBoundingClientRect().top + window.scrollY;
+            const elementHeight = element.offsetHeight;
+            
+            const targetScrollY = elementTop - (visibleViewportHeight / 2) + (elementHeight / 2);
+            
+            window.scrollTo({
+                top: targetScrollY,
+                behavior: behavior
+            });
+        }
+
+        // ==========================================
+        // 2. GESTIONE UI FOOTER E TRANSIZIONI
+        // ==========================================
+        const paletteContainer = document.getElementById('color-palette');
+        let lastHoveredData = null;
+        let currentlyViewing = null; 
+        
+        // VARIABILE CHIAVE: Blocca il sensore mentre cambiamo visuale
+        let isTransitioning = false;
+
+        function updateFooterData(photoData) {
+            if (document.body.classList.contains('view-about')) return;
+            if (!photoData) return;
+            
+            lastHoveredData = photoData;
+
+            document.getElementById('f-name').innerText = photoData.filename;
+            document.getElementById('f-created').innerText = photoData.created;
+            document.getElementById('f-dimensions').innerText = photoData.dimensions;
+            document.getElementById('f-make').innerText = photoData.make;
+            document.getElementById('f-model').innerText = photoData.model;
+            document.getElementById('f-cspace').innerText = photoData.color_space;
+            document.getElementById('f-cprofile').innerText = photoData.color_profile;
+            document.getElementById('f-focal').innerText = photoData.focal_length;
+            document.getElementById('f-alpha').innerText = photoData.alpha_channel;
+            document.getElementById('f-metering').innerText = photoData.metering_mode;
+            document.getElementById('f-fnumber').innerText = photoData.f_number;
+            document.getElementById('f-exposure-prog').innerText = photoData.exposure_program;
+            document.getElementById('f-exposure-time').innerText = photoData.exposure_time;
+
+            paletteContainer.innerHTML = '';
+            photoData.palette.forEach(item => {
+                const swatch = document.createElement('div');
+                swatch.className = 'color-swatch';
+                swatch.style.backgroundColor = item.colorStr;
+                swatch.style.width = `${item.percent}%`;
+                paletteContainer.appendChild(swatch);
+            });
+        }
+
+        // ==========================================
+        // 3. FUNZIONI DI APERTURA E CHIUSURA PROTETTE
+        // ==========================================
+        function openPhotoFromGrid(wrapper) {
+            isTransitioning = true; // ACCECA il sensore di scroll
+            
+            document.documentElement.classList.remove('snap-scroll'); // Spegne la calamita
+            switchViewClass('scroll'); // Cambia la griglia in layout singolo
+            
+            wrapper.offsetHeight; // Obbliga il browser a finire il ricalcolo grafico
+            
+            scrollToCustomCenter(wrapper, 'instant'); // Teletrasporto alla foto cliccata
+            currentlyViewing = wrapper; // Forza l'assegnazione globale
+            updateFooterData(wrapper.photoData);
+
+            // Riaccende sensore e calamita solo a operazione finita
+            setTimeout(() => {
+                document.documentElement.classList.add('snap-scroll');
+                isTransitioning = false; 
+            }, 100); 
+        }
+
+        function closeToGrid(targetWrapper) {
+            isTransitioning = true; // ACCECA il sensore
+            
+            document.documentElement.classList.remove('snap-scroll');
+            switchViewClass('grid');
+            
+            if (targetWrapper) {
+                targetWrapper.offsetHeight;
+                scrollToCustomCenter(targetWrapper, 'instant');
+            }
+
+            setTimeout(() => {
+                isTransitioning = false;
+            }, 100);
+        }
+
+        // ==========================================
+        // 4. FETCH JSON E COSTRUZIONE GRIGLIA
+        // ==========================================
+        fetch('portfolio_data.json')
+            .then(response => response.json())
+            .then(data => {
+                if (data && data.length > 0) {
+                    buildGallery(data);
+                }
+            })
+            .catch(error => {
+                console.error("Errore nel caricamento:", error);
+                document.getElementById('f-name').innerText = "Errore caricamento JSON";
+            });
+
+        function buildGallery(photoArray) {
+            const galleryGrid = document.getElementById('gallery-grid');
+            
+            let lastTappedWrapper = null;
+            let lastTapTime = 0;
+
+            const scrollObserver = new IntersectionObserver((entries) => {
+                // Se stiamo cambiando griglia tramite click, IGNORA lo scroll!
+                if (isTransitioning) return; 
+
+                entries.forEach(entry => {
+                    // Cerca il centro stretto (grazie al margin negativo)
+                    if (entry.isIntersecting && document.body.classList.contains('view-scroll')) {
+                        updateFooterData(entry.target.photoData);
+                        currentlyViewing = entry.target;
+                    }
+                });
+            }, { rootMargin: "-49% 0px -49% 0px" });
+
+            photoArray.forEach(photoData => {
+                const wrapper = document.createElement('div');
+                wrapper.className = 'photo-wrapper';
+                wrapper.photoData = photoData;
+                
+                const imgBase = new Image();
+                imgBase.className = 'photo-img';
+                imgBase.src = `imgs/${photoData.filename}`; 
+                imgBase.loading = "lazy"; 
+                
+                const imgTritone = new Image();
+                imgTritone.className = 'photo-img tritone-overlay';
+                imgTritone.src = `imgs/${photoData.filename}`; 
+                imgTritone.loading = "lazy"; 
+
+                wrapper.appendChild(imgBase);
+                wrapper.appendChild(imgTritone);
+
+                // HOVER (Desktop)
+                wrapper.addEventListener('mouseenter', () => updateFooterData(wrapper.photoData));
+
+                // CLICK / TAP
+                wrapper.addEventListener('click', (e) => {
+                    e.stopPropagation(); 
+                    if (document.body.classList.contains('view-scroll')) return;
+
+                    const isMobile = window.innerWidth <= 800;
+
+                    if (isMobile) {
+                        const currentTime = new Date().getTime();
+                        const tapLength = currentTime - lastTapTime;
+                        
+                        // LOGICA DOPPIO TAP MOBILE: Se tocco la stessa foto due volte in meno di 400ms -> APRI
+                        if (tapLength > 0 && tapLength < 400 && lastTappedWrapper === wrapper) {
+                            openPhotoFromGrid(wrapper);
+                        } else {
+                            // SINGOLO TAP MOBILE: Aggiorna dati e prepara l'eventuale doppio tap
+                            updateFooterData(wrapper.photoData);
+                            lastTappedWrapper = wrapper;
+                        }
+                        lastTapTime = currentTime;
+                    } else {
+                        // LOGICA DESKTOP: Click singolo -> APRI
+                        openPhotoFromGrid(wrapper);
+                    }
+                });
+
+                scrollObserver.observe(wrapper); 
+                galleryGrid.appendChild(wrapper); 
+            });
+
+            updateFooterData(photoArray[0]);
+            currentlyViewing = document.querySelector('.photo-wrapper');
+        }
+
+        // ==========================================
+        // 5. LOGICA SWITCH NAVIGAZIONE E CLICK FUORI
+        // ==========================================
+        const navGrid = document.getElementById('nav-grid');
+        const navScroll = document.getElementById('nav-scroll');
+        const navAbout = document.getElementById('nav-about');
+
+        // Modificata per cambiare solo classi base senza logica scroll
+        function switchViewClass(viewName) {
+            document.body.className = `view-${viewName}`;
+            document.querySelectorAll('.nav-btn').forEach(btn => btn.classList.remove('active-nav'));
+            document.getElementById(`nav-${viewName}`).classList.add('active-nav');
+            
+            if (viewName === 'about') {
+                document.querySelectorAll('.data-val').forEach(el => el.innerHTML = '&mdash;');
+                paletteContainer.innerHTML = '<div class="color-swatch" style="width: 100%; background-color: #000;"></div>';
+                window.scrollTo(0,0); 
+            }
+            adjustMainPadding();
+        }
+
+        navGrid.addEventListener('click', () => {
+            if (document.body.classList.contains('view-scroll')) {
+                closeToGrid(currentlyViewing);
+            } else {
+                switchViewClass('grid');
+            }
+        });
+
+        navScroll.addEventListener('click', () => {
+            if (document.body.classList.contains('view-grid') && currentlyViewing) {
+                openPhotoFromGrid(currentlyViewing);
+            } else {
+                switchViewClass('scroll');
+                document.documentElement.classList.add('snap-scroll');
+            }
+        });
+        
+        navAbout.addEventListener('click', () => {
+            document.documentElement.classList.remove('snap-scroll');
+            switchViewClass('about');
+        });
+
+        document.addEventListener('click', (e) => {
+            if (document.body.classList.contains('view-scroll')) {
+                if (!e.target.closest('.photo-wrapper') && !e.target.closest('footer')) {
+                    closeToGrid(currentlyViewing);
+                }
+            }
+        });
+
+        // ==========================================
+        // 6. CALCOLO SPAZIO INFERIORE DINAMICO
+        // ==========================================
+        function adjustMainPadding() {
+            const footerHeight = document.getElementById('app-footer').offsetHeight;
+            document.getElementById('main-content').style.paddingBottom = footerHeight + 'px';
+            document.documentElement.style.setProperty('--footer-height', footerHeight + 'px');
+        }
+
+        window.addEventListener('load', adjustMainPadding);
+        window.addEventListener('resize', adjustMainPadding);
+
+    </script>
+</body>
+</html>

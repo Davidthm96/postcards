@@ -1,0 +1,6568 @@
+[
+    {
+        "filename": "r0001795.jpg",
+        "created": "11 April 2026 at 19:54",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/5.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/400",
+        "palette": [
+            {
+                "colorStr": "#101010",
+                "percent": 46,
+                "luminosity": 15.999999999999998
+            },
+            {
+                "colorStr": "#203040",
+                "percent": 16,
+                "luminosity": 45.04
+            },
+            {
+                "colorStr": "#406070",
+                "percent": 14,
+                "luminosity": 88.256
+            },
+            {
+                "colorStr": "#805040",
+                "percent": 2,
+                "luminosity": 92.528
+            },
+            {
+                "colorStr": "#608090",
+                "percent": 7,
+                "luminosity": 120.256
+            },
+            {
+                "colorStr": "#b08050",
+                "percent": 1,
+                "luminosity": 136.88
+            },
+            {
+                "colorStr": "#80a0b0",
+                "percent": 7,
+                "luminosity": 152.25599999999997
+            },
+            {
+                "colorStr": "#e0a070",
+                "percent": 0,
+                "luminosity": 173.664
+            },
+            {
+                "colorStr": "#c0d0d0",
+                "percent": 7,
+                "luminosity": 203.21599999999998
+            },
+            {
+                "colorStr": "#f0d0a0",
+                "percent": 0,
+                "luminosity": 212.096
+            }
+        ]
+    },
+    {
+        "filename": "r0001855.jpg",
+        "created": "12 April 2026 at 13:49",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/6.3",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#202010",
+                "percent": 2,
+                "luminosity": 30.176
+            },
+            {
+                "colorStr": "#602010",
+                "percent": 0,
+                "luminosity": 49.312
+            },
+            {
+                "colorStr": "#604030",
+                "percent": 12,
+                "luminosity": 71.74399999999999
+            },
+            {
+                "colorStr": "#807050",
+                "percent": 25,
+                "luminosity": 113.136
+            },
+            {
+                "colorStr": "#b08060",
+                "percent": 0,
+                "luminosity": 138.70399999999998
+            },
+            {
+                "colorStr": "#a0a080",
+                "percent": 8,
+                "luminosity": 156.352
+            },
+            {
+                "colorStr": "#90a0b0",
+                "percent": 5,
+                "luminosity": 157.04
+            },
+            {
+                "colorStr": "#c0c090",
+                "percent": 1,
+                "luminosity": 186.528
+            },
+            {
+                "colorStr": "#c0c0c0",
+                "percent": 15,
+                "luminosity": 192.0
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": 32,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0001915.jpg",
+        "created": "12 April 2026 at 13:59",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/5.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 1,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#202020",
+                "percent": 29,
+                "luminosity": 31.999999999999996
+            },
+            {
+                "colorStr": "#504040",
+                "percent": 8,
+                "luminosity": 68.784
+            },
+            {
+                "colorStr": "#706060",
+                "percent": 4,
+                "luminosity": 100.784
+            },
+            {
+                "colorStr": "#908070",
+                "percent": 1,
+                "luminosity": 130.95999999999998
+            },
+            {
+                "colorStr": "#c09080",
+                "percent": 1,
+                "luminosity": 156.528
+            },
+            {
+                "colorStr": "#a0a0a0",
+                "percent": 6,
+                "luminosity": 160.0
+            },
+            {
+                "colorStr": "#c0c0d0",
+                "percent": 6,
+                "luminosity": 193.82399999999998
+            },
+            {
+                "colorStr": "#e0c0b0",
+                "percent": 1,
+                "luminosity": 199.744
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": 43,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0001919.jpg",
+        "created": "12 April 2026 at 14:01",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/4.5",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 6,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#f0100f0",
+                "percent": 2,
+                "luminosity": 82.86199999999998
+            },
+            {
+                "colorStr": "#806040",
+                "percent": 10,
+                "luminosity": 101.92
+            },
+            {
+                "colorStr": "#808080",
+                "percent": 2,
+                "luminosity": 127.99999999999999
+            },
+            {
+                "colorStr": "#b08060",
+                "percent": 4,
+                "luminosity": 138.70399999999998
+            },
+            {
+                "colorStr": "#a0a0a0",
+                "percent": 3,
+                "luminosity": 160.0
+            },
+            {
+                "colorStr": "#d0a080",
+                "percent": 0,
+                "luminosity": 170.704
+            },
+            {
+                "colorStr": "#c0c0c0",
+                "percent": 37,
+                "luminosity": 192.0
+            },
+            {
+                "colorStr": "#f0d0c0",
+                "percent": 4,
+                "luminosity": 215.744
+            },
+            {
+                "colorStr": "#f0f0f0",
+                "percent": 32,
+                "luminosity": 240.0
+            }
+        ]
+    },
+    {
+        "filename": "r0001937.jpg",
+        "created": "12 April 2026 at 14:04",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/4.5",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#101010",
+                "percent": 6,
+                "luminosity": 15.999999999999998
+            },
+            {
+                "colorStr": "#403020",
+                "percent": 2,
+                "luminosity": 50.96
+            },
+            {
+                "colorStr": "#606060",
+                "percent": 2,
+                "luminosity": 96.0
+            },
+            {
+                "colorStr": "#806040",
+                "percent": 6,
+                "luminosity": 101.92
+            },
+            {
+                "colorStr": "#808080",
+                "percent": 15,
+                "luminosity": 127.99999999999999
+            },
+            {
+                "colorStr": "#a08060",
+                "percent": 7,
+                "luminosity": 133.92
+            },
+            {
+                "colorStr": "#b0a080",
+                "percent": 27,
+                "luminosity": 161.136
+            },
+            {
+                "colorStr": "#b0b0b0",
+                "percent": 5,
+                "luminosity": 175.99999999999997
+            },
+            {
+                "colorStr": "#d0d0d0",
+                "percent": 32,
+                "luminosity": 207.99999999999997
+            },
+            {
+                "colorStr": "#f0f0f0",
+                "percent": -2,
+                "luminosity": 240.0
+            }
+        ]
+    },
+    {
+        "filename": "r0001962.jpg",
+        "created": "12 April 2026 at 14:12",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/4.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/2000",
+        "palette": [
+            {
+                "colorStr": "#402010",
+                "percent": 2,
+                "luminosity": 39.744
+            },
+            {
+                "colorStr": "#604030",
+                "percent": 13,
+                "luminosity": 71.74399999999999
+            },
+            {
+                "colorStr": "#606070",
+                "percent": 0,
+                "luminosity": 97.824
+            },
+            {
+                "colorStr": "#806050",
+                "percent": 38,
+                "luminosity": 103.744
+            },
+            {
+                "colorStr": "#808080",
+                "percent": 2,
+                "luminosity": 127.99999999999999
+            },
+            {
+                "colorStr": "#a08060",
+                "percent": 7,
+                "luminosity": 133.92
+            },
+            {
+                "colorStr": "#888888",
+                "percent": -1,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#a0a0a0",
+                "percent": 12,
+                "luminosity": 160.0
+            },
+            {
+                "colorStr": "#c0a080",
+                "percent": 0,
+                "luminosity": 165.92
+            },
+            {
+                "colorStr": "#c0c0c0",
+                "percent": 27,
+                "luminosity": 192.0
+            }
+        ]
+    },
+    {
+        "filename": "r0001964.jpg",
+        "created": "12 April 2026 at 14:12",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/5.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#302020",
+                "percent": 4,
+                "luminosity": 36.784
+            },
+            {
+                "colorStr": "#603020",
+                "percent": 0,
+                "luminosity": 60.528
+            },
+            {
+                "colorStr": "#605040",
+                "percent": 19,
+                "luminosity": 82.96
+            },
+            {
+                "colorStr": "#807060",
+                "percent": 8,
+                "luminosity": 114.96
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 1,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#b09070",
+                "percent": 28,
+                "luminosity": 149.92
+            },
+            {
+                "colorStr": "#b0a0a0",
+                "percent": 3,
+                "luminosity": 164.784
+            },
+            {
+                "colorStr": "#d0c0a0",
+                "percent": 16,
+                "luminosity": 193.136
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": 21,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0001990.jpg",
+        "created": "12 April 2026 at 14:16",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/4.5",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 4,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#202020",
+                "percent": 2,
+                "luminosity": 31.999999999999996
+            },
+            {
+                "colorStr": "#504020",
+                "percent": 32,
+                "luminosity": 65.136
+            },
+            {
+                "colorStr": "#404050",
+                "percent": 1,
+                "luminosity": 65.824
+            },
+            {
+                "colorStr": "#806060",
+                "percent": 1,
+                "luminosity": 105.568
+            },
+            {
+                "colorStr": "#a09080",
+                "percent": 2,
+                "luminosity": 146.96
+            },
+            {
+                "colorStr": "#b0b0b0",
+                "percent": 8,
+                "luminosity": 175.99999999999997
+            },
+            {
+                "colorStr": "#e0c0a0",
+                "percent": 1,
+                "luminosity": 197.92000000000002
+            },
+            {
+                "colorStr": "#d0d0d0",
+                "percent": 47,
+                "luminosity": 207.99999999999997
+            },
+            {
+                "colorStr": "#f0f0e0",
+                "percent": 2,
+                "luminosity": 238.176
+            }
+        ]
+    },
+    {
+        "filename": "r0002039.jpg",
+        "created": "12 April 2026 at 14:23",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/3.5",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1600",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 10,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#302020",
+                "percent": 0,
+                "luminosity": 36.784
+            },
+            {
+                "colorStr": "#604030",
+                "percent": 1,
+                "luminosity": 71.74399999999999
+            },
+            {
+                "colorStr": "#806050",
+                "percent": 13,
+                "luminosity": 103.744
+            },
+            {
+                "colorStr": "#a08070",
+                "percent": 41,
+                "luminosity": 135.744
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 1,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#c0a090",
+                "percent": 18,
+                "luminosity": 167.74399999999997
+            },
+            {
+                "colorStr": "#e0d0c0",
+                "percent": 11,
+                "luminosity": 210.96
+            },
+            {
+                "colorStr": "#f0f0f0",
+                "percent": 5,
+                "luminosity": 240.0
+            }
+        ]
+    },
+    {
+        "filename": "r0002045.jpg",
+        "created": "12 April 2026 at 15:16",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/14.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1250",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 1,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#404040",
+                "percent": 1,
+                "luminosity": 63.99999999999999
+            },
+            {
+                "colorStr": "#f0100100",
+                "percent": 0,
+                "luminosity": 81.26599999999999
+            },
+            {
+                "colorStr": "#606060",
+                "percent": 8,
+                "luminosity": 96.0
+            },
+            {
+                "colorStr": "#808080",
+                "percent": 19,
+                "luminosity": 127.99999999999999
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#a0a0a0",
+                "percent": 50,
+                "luminosity": 160.0
+            },
+            {
+                "colorStr": "#c0c0c0",
+                "percent": 16,
+                "luminosity": 192.0
+            },
+            {
+                "colorStr": "#f0f0f0",
+                "percent": 5,
+                "luminosity": 240.0
+            }
+        ]
+    },
+    {
+        "filename": "r0002137.jpg",
+        "created": "12 April 2026 at 19:03",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/3.5",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 33,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#302020",
+                "percent": 4,
+                "luminosity": 36.784
+            },
+            {
+                "colorStr": "#504040",
+                "percent": 2,
+                "luminosity": 68.784
+            },
+            {
+                "colorStr": "#f0100f0",
+                "percent": 0,
+                "luminosity": 82.86199999999998
+            },
+            {
+                "colorStr": "#706060",
+                "percent": 6,
+                "luminosity": 100.784
+            },
+            {
+                "colorStr": "#908070",
+                "percent": 2,
+                "luminosity": 130.95999999999998
+            },
+            {
+                "colorStr": "#888888",
+                "percent": -1,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#a0a0a0",
+                "percent": 4,
+                "luminosity": 160.0
+            },
+            {
+                "colorStr": "#c0c0c0",
+                "percent": 30,
+                "luminosity": 192.0
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": 20,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0002140.jpg",
+        "created": "12 April 2026 at 19:03",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/4.5",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 28,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#202020",
+                "percent": 7,
+                "luminosity": 31.999999999999996
+            },
+            {
+                "colorStr": "#404030",
+                "percent": 5,
+                "luminosity": 62.175999999999995
+            },
+            {
+                "colorStr": "#f0100f0",
+                "percent": 0,
+                "luminosity": 82.86199999999998
+            },
+            {
+                "colorStr": "#605050",
+                "percent": 0,
+                "luminosity": 84.78399999999999
+            },
+            {
+                "colorStr": "#707070",
+                "percent": 9,
+                "luminosity": 112.0
+            },
+            {
+                "colorStr": "#909090",
+                "percent": 19,
+                "luminosity": 144.0
+            },
+            {
+                "colorStr": "#c0a090",
+                "percent": 1,
+                "luminosity": 167.74399999999997
+            },
+            {
+                "colorStr": "#c0c0b0",
+                "percent": 14,
+                "luminosity": 190.176
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": 17,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0002169.jpg",
+        "created": "13 April 2026 at 09:22",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/3.5",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#101010",
+                "percent": 57,
+                "luminosity": 15.999999999999998
+            },
+            {
+                "colorStr": "#303020",
+                "percent": 4,
+                "luminosity": 46.176
+            },
+            {
+                "colorStr": "#604030",
+                "percent": 0,
+                "luminosity": 71.74399999999999
+            },
+            {
+                "colorStr": "#607090",
+                "percent": 2,
+                "luminosity": 110.864
+            },
+            {
+                "colorStr": "#907060",
+                "percent": -1,
+                "luminosity": 119.744
+            },
+            {
+                "colorStr": "#b09070",
+                "percent": 1,
+                "luminosity": 149.92
+            },
+            {
+                "colorStr": "#a0a0b0",
+                "percent": 8,
+                "luminosity": 161.82399999999998
+            },
+            {
+                "colorStr": "#e0c0a0",
+                "percent": 1,
+                "luminosity": 197.92000000000002
+            },
+            {
+                "colorStr": "#d0d0d0",
+                "percent": 26,
+                "luminosity": 207.99999999999997
+            },
+            {
+                "colorStr": "#f0f0e0",
+                "percent": 2,
+                "luminosity": 238.176
+            }
+        ]
+    },
+    {
+        "filename": "r0002198.jpg",
+        "created": "13 April 2026 at 09:32",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/2.8",
+        "exposure_program": "Normal",
+        "exposure_time": "1/250",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 10,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#403030",
+                "percent": 9,
+                "luminosity": 52.784
+            },
+            {
+                "colorStr": "#605040",
+                "percent": 16,
+                "luminosity": 82.96
+            },
+            {
+                "colorStr": "#807060",
+                "percent": 39,
+                "luminosity": 114.96
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 1,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#a0a090",
+                "percent": 24,
+                "luminosity": 158.176
+            },
+            {
+                "colorStr": "#d0c0b0",
+                "percent": 1,
+                "luminosity": 194.95999999999998
+            },
+            {
+                "colorStr": "#e0e0d0",
+                "percent": 0,
+                "luminosity": 222.176
+            }
+        ]
+    },
+    {
+        "filename": "r0002207.jpg",
+        "created": "13 April 2026 at 09:34",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/2.8",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1250",
+        "palette": [
+            {
+                "colorStr": "#202020",
+                "percent": 12,
+                "luminosity": 31.999999999999996
+            },
+            {
+                "colorStr": "#404040",
+                "percent": 12,
+                "luminosity": 63.99999999999999
+            },
+            {
+                "colorStr": "#606050",
+                "percent": 5,
+                "luminosity": 94.176
+            },
+            {
+                "colorStr": "#808080",
+                "percent": 15,
+                "luminosity": 127.99999999999999
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#a0a090",
+                "percent": 3,
+                "luminosity": 158.176
+            },
+            {
+                "colorStr": "#c0c0c0",
+                "percent": 19,
+                "luminosity": 192.0
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": 34,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0002234.jpg",
+        "created": "13 April 2026 at 09:37",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/2.8",
+        "exposure_program": "Normal",
+        "exposure_time": "1/60",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 2,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#302020",
+                "percent": 5,
+                "luminosity": 36.784
+            },
+            {
+                "colorStr": "#603020",
+                "percent": 0,
+                "luminosity": 60.528
+            },
+            {
+                "colorStr": "#605040",
+                "percent": 9,
+                "luminosity": 82.96
+            },
+            {
+                "colorStr": "#807060",
+                "percent": 16,
+                "luminosity": 114.96
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#a09080",
+                "percent": 18,
+                "luminosity": 146.96
+            },
+            {
+                "colorStr": "#c0b0a0",
+                "percent": 35,
+                "luminosity": 178.96
+            },
+            {
+                "colorStr": "#e0d0c0",
+                "percent": 14,
+                "luminosity": 210.96
+            },
+            {
+                "colorStr": "#f0f0e0",
+                "percent": 1,
+                "luminosity": 238.176
+            }
+        ]
+    },
+    {
+        "filename": "r0002252.jpg",
+        "created": "13 April 2026 at 09:42",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/2.8",
+        "exposure_program": "Normal",
+        "exposure_time": "1/320",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 20,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#302020",
+                "percent": 7,
+                "luminosity": 36.784
+            },
+            {
+                "colorStr": "#605040",
+                "percent": 18,
+                "luminosity": 82.96
+            },
+            {
+                "colorStr": "#807060",
+                "percent": 6,
+                "luminosity": 114.96
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#a09080",
+                "percent": 26,
+                "luminosity": 146.96
+            },
+            {
+                "colorStr": "#c0b0a0",
+                "percent": 12,
+                "luminosity": 178.96
+            },
+            {
+                "colorStr": "#d0d0c0",
+                "percent": 4,
+                "luminosity": 206.176
+            },
+            {
+                "colorStr": "#f0f0f0",
+                "percent": 7,
+                "luminosity": 240.0
+            }
+        ]
+    },
+    {
+        "filename": "r0002281.jpg",
+        "created": "13 April 2026 at 09:50",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/3.5",
+        "exposure_program": "Normal",
+        "exposure_time": "1/2000",
+        "palette": [
+            {
+                "colorStr": "#201010",
+                "percent": 0,
+                "luminosity": 20.784000000000002
+            },
+            {
+                "colorStr": "#403010",
+                "percent": 1,
+                "luminosity": 49.135999999999996
+            },
+            {
+                "colorStr": "#604030",
+                "percent": 2,
+                "luminosity": 71.74399999999999
+            },
+            {
+                "colorStr": "#405070",
+                "percent": 27,
+                "luminosity": 78.86399999999999
+            },
+            {
+                "colorStr": "#806050",
+                "percent": 13,
+                "luminosity": 103.744
+            },
+            {
+                "colorStr": "#507090",
+                "percent": 1,
+                "luminosity": 106.08
+            },
+            {
+                "colorStr": "#a08060",
+                "percent": 29,
+                "luminosity": 133.92
+            },
+            {
+                "colorStr": "#8090a0",
+                "percent": 6,
+                "luminosity": 141.04
+            },
+            {
+                "colorStr": "#c0a090",
+                "percent": 2,
+                "luminosity": 167.74399999999997
+            },
+            {
+                "colorStr": "#c0c0c0",
+                "percent": 19,
+                "luminosity": 192.0
+            }
+        ]
+    },
+    {
+        "filename": "r0002294.jpg",
+        "created": "15 April 2026 at 09:09",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/5.6",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#202020",
+                "percent": 11,
+                "luminosity": 31.999999999999996
+            },
+            {
+                "colorStr": "#503020",
+                "percent": 1,
+                "luminosity": 55.744
+            },
+            {
+                "colorStr": "#805030",
+                "percent": 4,
+                "luminosity": 90.704
+            },
+            {
+                "colorStr": "#707070",
+                "percent": 1,
+                "luminosity": 112.0
+            },
+            {
+                "colorStr": "#8090a0",
+                "percent": 23,
+                "luminosity": 141.04
+            },
+            {
+                "colorStr": "#c08050",
+                "percent": 11,
+                "luminosity": 141.664
+            },
+            {
+                "colorStr": "#90b0c0",
+                "percent": 1,
+                "luminosity": 168.256
+            },
+            {
+                "colorStr": "#e0b070",
+                "percent": 11,
+                "luminosity": 183.056
+            },
+            {
+                "colorStr": "#c0c0c0",
+                "percent": 36,
+                "luminosity": 192.0
+            },
+            {
+                "colorStr": "#f0d0a0",
+                "percent": 1,
+                "luminosity": 212.096
+            }
+        ]
+    },
+    {
+        "filename": "r0002298.jpg",
+        "created": "15 April 2026 at 09:11",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/3.2",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1600",
+        "palette": [
+            {
+                "colorStr": "#202020",
+                "percent": 12,
+                "luminosity": 31.999999999999996
+            },
+            {
+                "colorStr": "#404040",
+                "percent": 3,
+                "luminosity": 63.99999999999999
+            },
+            {
+                "colorStr": "#704030",
+                "percent": 2,
+                "luminosity": 76.52799999999999
+            },
+            {
+                "colorStr": "#a06040",
+                "percent": 12,
+                "luminosity": 111.488
+            },
+            {
+                "colorStr": "#c08050",
+                "percent": 25,
+                "luminosity": 141.664
+            },
+            {
+                "colorStr": "#909090",
+                "percent": 3,
+                "luminosity": 144.0
+            },
+            {
+                "colorStr": "#d0a070",
+                "percent": 1,
+                "luminosity": 168.88
+            },
+            {
+                "colorStr": "#b0b0b0",
+                "percent": 1,
+                "luminosity": 175.99999999999997
+            },
+            {
+                "colorStr": "#d0d0d0",
+                "percent": 40,
+                "luminosity": 207.99999999999997
+            },
+            {
+                "colorStr": "#f0d0b0",
+                "percent": 1,
+                "luminosity": 213.92
+            }
+        ]
+    },
+    {
+        "filename": "r0002306.jpg",
+        "created": "15 April 2026 at 09:15",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/4.5",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#202020",
+                "percent": 20,
+                "luminosity": 31.999999999999996
+            },
+            {
+                "colorStr": "#404030",
+                "percent": 8,
+                "luminosity": 62.175999999999995
+            },
+            {
+                "colorStr": "#206030",
+                "percent": 1,
+                "luminosity": 71.392
+            },
+            {
+                "colorStr": "#308050",
+                "percent": 13,
+                "luminosity": 98.608
+            },
+            {
+                "colorStr": "#706050",
+                "percent": 2,
+                "luminosity": 98.96000000000001
+            },
+            {
+                "colorStr": "#40b070",
+                "percent": 10,
+                "luminosity": 135.216
+            },
+            {
+                "colorStr": "#90a0c0",
+                "percent": 1,
+                "luminosity": 158.864
+            },
+            {
+                "colorStr": "#60d090",
+                "percent": 4,
+                "luminosity": 167.21599999999998
+            },
+            {
+                "colorStr": "#c0c0d0",
+                "percent": 1,
+                "luminosity": 193.82399999999998
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": 40,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0002314.jpg",
+        "created": "15 April 2026 at 09:16",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/2.8",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1250",
+        "palette": [
+            {
+                "colorStr": "#202020",
+                "percent": 43,
+                "luminosity": 31.999999999999996
+            },
+            {
+                "colorStr": "#404030",
+                "percent": 5,
+                "luminosity": 62.175999999999995
+            },
+            {
+                "colorStr": "#606050",
+                "percent": 2,
+                "luminosity": 94.176
+            },
+            {
+                "colorStr": "#908070",
+                "percent": 0,
+                "luminosity": 130.95999999999998
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 1,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#8090b0",
+                "percent": 15,
+                "luminosity": 142.86399999999998
+            },
+            {
+                "colorStr": "#a0c0d0",
+                "percent": 25,
+                "luminosity": 184.25599999999997
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": 9,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0002336.jpg",
+        "created": "15 April 2026 at 09:25",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/3.5",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100f0e0",
+                "percent": 2,
+                "luminosity": 15.184999999999999
+            },
+            {
+                "colorStr": "#403020",
+                "percent": 23,
+                "luminosity": 50.96
+            },
+            {
+                "colorStr": "#605040",
+                "percent": 6,
+                "luminosity": 82.96
+            },
+            {
+                "colorStr": "#807060",
+                "percent": 14,
+                "luminosity": 114.96
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#a09080",
+                "percent": 37,
+                "luminosity": 146.96
+            },
+            {
+                "colorStr": "#c0b0a0",
+                "percent": 10,
+                "luminosity": 178.96
+            },
+            {
+                "colorStr": "#e0d0c0",
+                "percent": 7,
+                "luminosity": 210.96
+            },
+            {
+                "colorStr": "#f0f0e0",
+                "percent": 1,
+                "luminosity": 238.176
+            }
+        ]
+    },
+    {
+        "filename": "r0002348.jpg",
+        "created": "15 April 2026 at 09:27",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/3.2",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 6,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#202020",
+                "percent": 43,
+                "luminosity": 31.999999999999996
+            },
+            {
+                "colorStr": "#404040",
+                "percent": 4,
+                "luminosity": 63.99999999999999
+            },
+            {
+                "colorStr": "#f0100100",
+                "percent": 1,
+                "luminosity": 81.26599999999999
+            },
+            {
+                "colorStr": "#606050",
+                "percent": 14,
+                "luminosity": 94.176
+            },
+            {
+                "colorStr": "#808070",
+                "percent": 5,
+                "luminosity": 126.17599999999999
+            },
+            {
+                "colorStr": "#b0a090",
+                "percent": 1,
+                "luminosity": 162.95999999999998
+            },
+            {
+                "colorStr": "#f0c090",
+                "percent": 2,
+                "luminosity": 200.88
+            },
+            {
+                "colorStr": "#f0e0c0",
+                "percent": 22,
+                "luminosity": 225.136
+            },
+            {
+                "colorStr": "#e0e0f0",
+                "percent": 2,
+                "luminosity": 225.824
+            }
+        ]
+    },
+    {
+        "filename": "r0002349.jpg",
+        "created": "15 April 2026 at 09:27",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/2.8",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#202020",
+                "percent": 30,
+                "luminosity": 31.999999999999996
+            },
+            {
+                "colorStr": "#403040",
+                "percent": -1,
+                "luminosity": 54.608
+            },
+            {
+                "colorStr": "#f0100100",
+                "percent": 3,
+                "luminosity": 81.26599999999999
+            },
+            {
+                "colorStr": "#605040",
+                "percent": 13,
+                "luminosity": 82.96
+            },
+            {
+                "colorStr": "#908070",
+                "percent": 14,
+                "luminosity": 130.95999999999998
+            },
+            {
+                "colorStr": "#b0a090",
+                "percent": 9,
+                "luminosity": 162.95999999999998
+            },
+            {
+                "colorStr": "#c0d0e0",
+                "percent": 16,
+                "luminosity": 205.04
+            },
+            {
+                "colorStr": "#e0d0c0",
+                "percent": 5,
+                "luminosity": 210.96
+            },
+            {
+                "colorStr": "#f0f0100",
+                "percent": 1,
+                "luminosity": 214.464
+            },
+            {
+                "colorStr": "#f0f0f0",
+                "percent": 10,
+                "luminosity": 240.0
+            }
+        ]
+    },
+    {
+        "filename": "r0002373.jpg",
+        "created": "15 April 2026 at 09:35",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/5.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#201010",
+                "percent": 4,
+                "luminosity": 20.784000000000002
+            },
+            {
+                "colorStr": "#405070",
+                "percent": 2,
+                "luminosity": 78.86399999999999
+            },
+            {
+                "colorStr": "#905020",
+                "percent": 1,
+                "luminosity": 93.66399999999999
+            },
+            {
+                "colorStr": "#608090",
+                "percent": 74,
+                "luminosity": 120.256
+            },
+            {
+                "colorStr": "#b07040",
+                "percent": 3,
+                "luminosity": 125.664
+            },
+            {
+                "colorStr": "#90a0b0",
+                "percent": 5,
+                "luminosity": 157.04
+            },
+            {
+                "colorStr": "#e09050",
+                "percent": 0,
+                "luminosity": 160.624
+            },
+            {
+                "colorStr": "#e0c070",
+                "percent": 7,
+                "luminosity": 192.448
+            },
+            {
+                "colorStr": "#d0d0d0",
+                "percent": 3,
+                "luminosity": 207.99999999999997
+            },
+            {
+                "colorStr": "#f0d0a0",
+                "percent": 1,
+                "luminosity": 212.096
+            }
+        ]
+    },
+    {
+        "filename": "r0002398.jpg",
+        "created": "15 April 2026 at 09:40",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/3.5",
+        "exposure_program": "Normal",
+        "exposure_time": "1/2000",
+        "palette": [
+            {
+                "colorStr": "#100100f0",
+                "percent": 2,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#302020",
+                "percent": 26,
+                "luminosity": 36.784
+            },
+            {
+                "colorStr": "#603020",
+                "percent": 1,
+                "luminosity": 60.528
+            },
+            {
+                "colorStr": "#705040",
+                "percent": 17,
+                "luminosity": 87.744
+            },
+            {
+                "colorStr": "#908060",
+                "percent": 24,
+                "luminosity": 129.136
+            },
+            {
+                "colorStr": "#c08060",
+                "percent": 0,
+                "luminosity": 143.48799999999997
+            },
+            {
+                "colorStr": "#90a0b0",
+                "percent": 10,
+                "luminosity": 157.04
+            },
+            {
+                "colorStr": "#b0a080",
+                "percent": 1,
+                "luminosity": 161.136
+            },
+            {
+                "colorStr": "#d0c0b0",
+                "percent": 5,
+                "luminosity": 194.95999999999998
+            },
+            {
+                "colorStr": "#e0e0d0",
+                "percent": 14,
+                "luminosity": 222.176
+            }
+        ]
+    },
+    {
+        "filename": "r0002439.jpg",
+        "created": "15 April 2026 at 09:46",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/5.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#202020",
+                "percent": 17,
+                "luminosity": 31.999999999999996
+            },
+            {
+                "colorStr": "#404040",
+                "percent": 2,
+                "luminosity": 63.99999999999999
+            },
+            {
+                "colorStr": "#707070",
+                "percent": 1,
+                "luminosity": 112.0
+            },
+            {
+                "colorStr": "#b06020",
+                "percent": 3,
+                "luminosity": 112.624
+            },
+            {
+                "colorStr": "#e09040",
+                "percent": 28,
+                "luminosity": 158.79999999999998
+            },
+            {
+                "colorStr": "#a0a0a0",
+                "percent": 2,
+                "luminosity": 160.0
+            },
+            {
+                "colorStr": "#f0b060",
+                "percent": 4,
+                "luminosity": 186.016
+            },
+            {
+                "colorStr": "#c0c0c0",
+                "percent": 39,
+                "luminosity": 192.0
+            },
+            {
+                "colorStr": "#f0d0a0",
+                "percent": 5,
+                "luminosity": 212.096
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": -1,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0002499.jpg",
+        "created": "15 April 2026 at 10:00",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/4.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 11,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#403030",
+                "percent": 20,
+                "luminosity": 52.784
+            },
+            {
+                "colorStr": "#405050",
+                "percent": 0,
+                "luminosity": 75.216
+            },
+            {
+                "colorStr": "#704030",
+                "percent": 0,
+                "luminosity": 76.52799999999999
+            },
+            {
+                "colorStr": "#706050",
+                "percent": 18,
+                "luminosity": 98.96000000000001
+            },
+            {
+                "colorStr": "#8090a0",
+                "percent": 3,
+                "luminosity": 141.04
+            },
+            {
+                "colorStr": "#a09080",
+                "percent": 4,
+                "luminosity": 146.96
+            },
+            {
+                "colorStr": "#b0b0b0",
+                "percent": 39,
+                "luminosity": 175.99999999999997
+            },
+            {
+                "colorStr": "#c0d0d0",
+                "percent": 4,
+                "luminosity": 203.21599999999998
+            },
+            {
+                "colorStr": "#f0f0f0",
+                "percent": 1,
+                "luminosity": 240.0
+            }
+        ]
+    },
+    {
+        "filename": "r0002502.jpg",
+        "created": "15 April 2026 at 10:02",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/4.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 11,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#202020",
+                "percent": 4,
+                "luminosity": 31.999999999999996
+            },
+            {
+                "colorStr": "#404030",
+                "percent": 45,
+                "luminosity": 62.175999999999995
+            },
+            {
+                "colorStr": "#f0100100",
+                "percent": 2,
+                "luminosity": 81.26599999999999
+            },
+            {
+                "colorStr": "#605050",
+                "percent": 1,
+                "luminosity": 84.78399999999999
+            },
+            {
+                "colorStr": "#a0a0a0",
+                "percent": 1,
+                "luminosity": 160.0
+            },
+            {
+                "colorStr": "#f0c090",
+                "percent": 1,
+                "luminosity": 200.88
+            },
+            {
+                "colorStr": "#c0d0e0",
+                "percent": 11,
+                "luminosity": 205.04
+            },
+            {
+                "colorStr": "#f0e0c0",
+                "percent": 2,
+                "luminosity": 225.136
+            },
+            {
+                "colorStr": "#f0f0f0",
+                "percent": 22,
+                "luminosity": 240.0
+            }
+        ]
+    },
+    {
+        "filename": "r0002535.jpg",
+        "created": "15 April 2026 at 21:48",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/2.8",
+        "exposure_program": "Normal",
+        "exposure_time": "1/30",
+        "palette": [
+            {
+                "colorStr": "#101010",
+                "percent": 63,
+                "luminosity": 15.999999999999998
+            },
+            {
+                "colorStr": "#403030",
+                "percent": 2,
+                "luminosity": 52.784
+            },
+            {
+                "colorStr": "#704030",
+                "percent": 0,
+                "luminosity": 76.52799999999999
+            },
+            {
+                "colorStr": "#505050",
+                "percent": 9,
+                "luminosity": 80.0
+            },
+            {
+                "colorStr": "#707070",
+                "percent": 15,
+                "luminosity": 112.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 1,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#909090",
+                "percent": 3,
+                "luminosity": 144.0
+            },
+            {
+                "colorStr": "#c0a090",
+                "percent": 0,
+                "luminosity": 167.74399999999997
+            },
+            {
+                "colorStr": "#c0c0c0",
+                "percent": 5,
+                "luminosity": 192.0
+            },
+            {
+                "colorStr": "#f0e0e0",
+                "percent": 2,
+                "luminosity": 228.784
+            }
+        ]
+    },
+    {
+        "filename": "r0002566.jpg",
+        "created": "18 April 2026 at 10:14",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/6.3",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 6,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#203020",
+                "percent": 7,
+                "luminosity": 41.392
+            },
+            {
+                "colorStr": "#404040",
+                "percent": 29,
+                "luminosity": 63.99999999999999
+            },
+            {
+                "colorStr": "#f0100100",
+                "percent": 0,
+                "luminosity": 81.26599999999999
+            },
+            {
+                "colorStr": "#606060",
+                "percent": 13,
+                "luminosity": 96.0
+            },
+            {
+                "colorStr": "#808080",
+                "percent": 7,
+                "luminosity": 127.99999999999999
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#a0a0a0",
+                "percent": 24,
+                "luminosity": 160.0
+            },
+            {
+                "colorStr": "#c0c0c0",
+                "percent": 9,
+                "luminosity": 192.0
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": 5,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0002613.jpg",
+        "created": "18 April 2026 at 10:45",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/4.5",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 8,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#402020",
+                "percent": 4,
+                "luminosity": 41.568000000000005
+            },
+            {
+                "colorStr": "#604030",
+                "percent": 17,
+                "luminosity": 71.74399999999999
+            },
+            {
+                "colorStr": "#506060",
+                "percent": 1,
+                "luminosity": 91.216
+            },
+            {
+                "colorStr": "#806050",
+                "percent": 7,
+                "luminosity": 103.744
+            },
+            {
+                "colorStr": "#708080",
+                "percent": 12,
+                "luminosity": 123.216
+            },
+            {
+                "colorStr": "#a08060",
+                "percent": 1,
+                "luminosity": 133.92
+            },
+            {
+                "colorStr": "#b0a090",
+                "percent": -1,
+                "luminosity": 162.95999999999998
+            },
+            {
+                "colorStr": "#c0c0c0",
+                "percent": 49,
+                "luminosity": 192.0
+            },
+            {
+                "colorStr": "#e0e0d0",
+                "percent": 2,
+                "luminosity": 222.176
+            }
+        ]
+    },
+    {
+        "filename": "r0002621.jpg",
+        "created": "18 April 2026 at 10:46",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/5.6",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 6,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#402010",
+                "percent": 1,
+                "luminosity": 39.744
+            },
+            {
+                "colorStr": "#203030",
+                "percent": 6,
+                "luminosity": 43.216
+            },
+            {
+                "colorStr": "#504030",
+                "percent": 14,
+                "luminosity": 66.96
+            },
+            {
+                "colorStr": "#506060",
+                "percent": 7,
+                "luminosity": 91.216
+            },
+            {
+                "colorStr": "#806040",
+                "percent": 1,
+                "luminosity": 101.92
+            },
+            {
+                "colorStr": "#707080",
+                "percent": 0,
+                "luminosity": 113.824
+            },
+            {
+                "colorStr": "#a09090",
+                "percent": 2,
+                "luminosity": 148.784
+            },
+            {
+                "colorStr": "#b0b0b0",
+                "percent": 43,
+                "luminosity": 175.99999999999997
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": 20,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0002669.jpg",
+        "created": "18 April 2026 at 12:02",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/3.2",
+        "exposure_program": "Normal",
+        "exposure_time": "1/2000",
+        "palette": [
+            {
+                "colorStr": "#101010",
+                "percent": 18,
+                "luminosity": 15.999999999999998
+            },
+            {
+                "colorStr": "#303020",
+                "percent": 5,
+                "luminosity": 46.176
+            },
+            {
+                "colorStr": "#605050",
+                "percent": 2,
+                "luminosity": 84.78399999999999
+            },
+            {
+                "colorStr": "#807060",
+                "percent": 2,
+                "luminosity": 114.96
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#a09080",
+                "percent": 18,
+                "luminosity": 146.96
+            },
+            {
+                "colorStr": "#b0b0b0",
+                "percent": 0,
+                "luminosity": 175.99999999999997
+            },
+            {
+                "colorStr": "#d0d0d0",
+                "percent": 55,
+                "luminosity": 207.99999999999997
+            }
+        ]
+    },
+    {
+        "filename": "r0002676.jpg",
+        "created": "18 April 2026 at 12:04",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/3.5",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1250",
+        "palette": [
+            {
+                "colorStr": "#202020",
+                "percent": 3,
+                "luminosity": 31.999999999999996
+            },
+            {
+                "colorStr": "#404040",
+                "percent": 27,
+                "luminosity": 63.99999999999999
+            },
+            {
+                "colorStr": "#606060",
+                "percent": 2,
+                "luminosity": 96.0
+            },
+            {
+                "colorStr": "#906050",
+                "percent": 0,
+                "luminosity": 108.52799999999999
+            },
+            {
+                "colorStr": "#808080",
+                "percent": 5,
+                "luminosity": 127.99999999999999
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#c0b090",
+                "percent": 4,
+                "luminosity": 177.136
+            },
+            {
+                "colorStr": "#c0c0c0",
+                "percent": 59,
+                "luminosity": 192.0
+            },
+            {
+                "colorStr": "#f0d0c0",
+                "percent": 0,
+                "luminosity": 215.744
+            }
+        ]
+    },
+    {
+        "filename": "r0002758.jpg",
+        "created": "18 April 2026 at 12:19",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/4.5",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 14,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#303030",
+                "percent": 12,
+                "luminosity": 48.0
+            },
+            {
+                "colorStr": "#505050",
+                "percent": 4,
+                "luminosity": 80.0
+            },
+            {
+                "colorStr": "#806050",
+                "percent": 0,
+                "luminosity": 103.744
+            },
+            {
+                "colorStr": "#607070",
+                "percent": 1,
+                "luminosity": 107.21600000000001
+            },
+            {
+                "colorStr": "#908070",
+                "percent": 0,
+                "luminosity": 130.95999999999998
+            },
+            {
+                "colorStr": "#9090a0",
+                "percent": 3,
+                "luminosity": 145.82399999999998
+            },
+            {
+                "colorStr": "#b0b0b0",
+                "percent": 61,
+                "luminosity": 175.99999999999997
+            },
+            {
+                "colorStr": "#e0c0a0",
+                "percent": 0,
+                "luminosity": 197.92000000000002
+            },
+            {
+                "colorStr": "#f0e0d0",
+                "percent": 5,
+                "luminosity": 226.95999999999998
+            }
+        ]
+    },
+    {
+        "filename": "r0002761.jpg",
+        "created": "18 April 2026 at 12:20",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/5.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 8,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#202020",
+                "percent": 1,
+                "luminosity": 31.999999999999996
+            },
+            {
+                "colorStr": "#504040",
+                "percent": 1,
+                "luminosity": 68.784
+            },
+            {
+                "colorStr": "#804030",
+                "percent": 0,
+                "luminosity": 81.312
+            },
+            {
+                "colorStr": "#907050",
+                "percent": 2,
+                "luminosity": 117.92
+            },
+            {
+                "colorStr": "#888888",
+                "percent": -2,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#a09070",
+                "percent": 72,
+                "luminosity": 145.136
+            },
+            {
+                "colorStr": "#d0b0a0",
+                "percent": 2,
+                "luminosity": 183.744
+            },
+            {
+                "colorStr": "#e0d0c0",
+                "percent": 5,
+                "luminosity": 210.96
+            },
+            {
+                "colorStr": "#f0f0e0",
+                "percent": 11,
+                "luminosity": 238.176
+            }
+        ]
+    },
+    {
+        "filename": "r0002782.jpg",
+        "created": "18 April 2026 at 12:34",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/4.5",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#202020",
+                "percent": 34,
+                "luminosity": 31.999999999999996
+            },
+            {
+                "colorStr": "#501010",
+                "percent": 2,
+                "luminosity": 35.135999999999996
+            },
+            {
+                "colorStr": "#800010",
+                "percent": 1,
+                "luminosity": 40.096
+            },
+            {
+                "colorStr": "#504030",
+                "percent": 2,
+                "luminosity": 66.96
+            },
+            {
+                "colorStr": "#c01020",
+                "percent": 4,
+                "luminosity": 70.448
+            },
+            {
+                "colorStr": "#806040",
+                "percent": 12,
+                "luminosity": 101.92
+            },
+            {
+                "colorStr": "#a08060",
+                "percent": 7,
+                "luminosity": 133.92
+            },
+            {
+                "colorStr": "#d0a080",
+                "percent": 1,
+                "luminosity": 170.704
+            },
+            {
+                "colorStr": "#e0c0a0",
+                "percent": 3,
+                "luminosity": 197.92000000000002
+            },
+            {
+                "colorStr": "#f0f0f0",
+                "percent": 34,
+                "luminosity": 240.0
+            }
+        ]
+    },
+    {
+        "filename": "r0002800.jpg",
+        "created": "18 April 2026 at 12:36",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/7.1",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#101010",
+                "percent": 3,
+                "luminosity": 15.999999999999998
+            },
+            {
+                "colorStr": "#303020",
+                "percent": 1,
+                "luminosity": 46.176
+            },
+            {
+                "colorStr": "#604030",
+                "percent": 30,
+                "luminosity": 71.74399999999999
+            },
+            {
+                "colorStr": "#806050",
+                "percent": 5,
+                "luminosity": 103.744
+            },
+            {
+                "colorStr": "#b07060",
+                "percent": 0,
+                "luminosity": 129.31199999999998
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#b09080",
+                "percent": 2,
+                "luminosity": 151.744
+            },
+            {
+                "colorStr": "#b0b0b0",
+                "percent": 48,
+                "luminosity": 175.99999999999997
+            },
+            {
+                "colorStr": "#d0b090",
+                "percent": 0,
+                "luminosity": 181.92
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": 11,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0002804.jpg",
+        "created": "18 April 2026 at 12:37",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/5.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 2,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#403020",
+                "percent": 19,
+                "luminosity": 50.96
+            },
+            {
+                "colorStr": "#605040",
+                "percent": 6,
+                "luminosity": 82.96
+            },
+            {
+                "colorStr": "#807040",
+                "percent": 0,
+                "luminosity": 111.312
+            },
+            {
+                "colorStr": "#a08060",
+                "percent": 7,
+                "luminosity": 133.92
+            },
+            {
+                "colorStr": "#90b070",
+                "percent": 0,
+                "luminosity": 159.136
+            },
+            {
+                "colorStr": "#c0a080",
+                "percent": 19,
+                "luminosity": 165.92
+            },
+            {
+                "colorStr": "#b0b0b0",
+                "percent": 44,
+                "luminosity": 175.99999999999997
+            },
+            {
+                "colorStr": "#e0e0c0",
+                "percent": 3,
+                "luminosity": 220.352
+            },
+            {
+                "colorStr": "#f0f0f0",
+                "percent": 0,
+                "luminosity": 240.0
+            }
+        ]
+    },
+    {
+        "filename": "r0002829.jpg",
+        "created": "18 April 2026 at 12:45",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/5.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1250",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 22,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#204040",
+                "percent": 1,
+                "luminosity": 54.431999999999995
+            },
+            {
+                "colorStr": "#407060",
+                "percent": 4,
+                "luminosity": 95.824
+            },
+            {
+                "colorStr": "#608080",
+                "percent": 1,
+                "luminosity": 118.432
+            },
+            {
+                "colorStr": "#888888",
+                "percent": -1,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#909090",
+                "percent": 43,
+                "luminosity": 144.0
+            },
+            {
+                "colorStr": "#c09070",
+                "percent": 0,
+                "luminosity": 154.70399999999998
+            },
+            {
+                "colorStr": "#d0b090",
+                "percent": 20,
+                "luminosity": 181.92
+            },
+            {
+                "colorStr": "#f0d0c0",
+                "percent": 3,
+                "luminosity": 215.744
+            },
+            {
+                "colorStr": "#f0f0e0",
+                "percent": 7,
+                "luminosity": 238.176
+            }
+        ]
+    },
+    {
+        "filename": "r0002837.jpg",
+        "created": "18 April 2026 at 12:59",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/4.5",
+        "exposure_program": "Normal",
+        "exposure_time": "1/2000",
+        "palette": [
+            {
+                "colorStr": "#201010",
+                "percent": 2,
+                "luminosity": 20.784000000000002
+            },
+            {
+                "colorStr": "#403020",
+                "percent": 32,
+                "luminosity": 50.96
+            },
+            {
+                "colorStr": "#605030",
+                "percent": 10,
+                "luminosity": 81.13599999999998
+            },
+            {
+                "colorStr": "#707050",
+                "percent": 2,
+                "luminosity": 108.352
+            },
+            {
+                "colorStr": "#908070",
+                "percent": 0,
+                "luminosity": 130.95999999999998
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#a0a090",
+                "percent": 54,
+                "luminosity": 158.176
+            }
+        ]
+    },
+    {
+        "filename": "r0002863.jpg",
+        "created": "18 April 2026 at 13:13",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/5.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/2000",
+        "palette": [
+            {
+                "colorStr": "#100100f0",
+                "percent": 1,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#302010",
+                "percent": 0,
+                "luminosity": 34.959999999999994
+            },
+            {
+                "colorStr": "#504030",
+                "percent": 5,
+                "luminosity": 66.96
+            },
+            {
+                "colorStr": "#706040",
+                "percent": 1,
+                "luminosity": 97.13600000000001
+            },
+            {
+                "colorStr": "#907060",
+                "percent": 13,
+                "luminosity": 119.744
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#909090",
+                "percent": 73,
+                "luminosity": 144.0
+            },
+            {
+                "colorStr": "#c0a090",
+                "percent": 3,
+                "luminosity": 167.74399999999997
+            },
+            {
+                "colorStr": "#d0c0b0",
+                "percent": 2,
+                "luminosity": 194.95999999999998
+            },
+            {
+                "colorStr": "#f0e0e0",
+                "percent": 2,
+                "luminosity": 228.784
+            }
+        ]
+    },
+    {
+        "filename": "r0002865.jpg",
+        "created": "18 April 2026 at 13:13",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/4.5",
+        "exposure_program": "Normal",
+        "exposure_time": "1/2000",
+        "palette": [
+            {
+                "colorStr": "#605040",
+                "percent": 1,
+                "luminosity": 82.96
+            },
+            {
+                "colorStr": "#707070",
+                "percent": 16,
+                "luminosity": 112.0
+            },
+            {
+                "colorStr": "#907050",
+                "percent": 1,
+                "luminosity": 117.92
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": -1,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#909090",
+                "percent": 54,
+                "luminosity": 144.0
+            },
+            {
+                "colorStr": "#c0a090",
+                "percent": 29,
+                "luminosity": 167.74399999999997
+            },
+            {
+                "colorStr": "#e0c0a0",
+                "percent": 0,
+                "luminosity": 197.92000000000002
+            }
+        ]
+    },
+    {
+        "filename": "r0002928.jpg",
+        "created": "18 April 2026 at 13:45",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/5.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100f0",
+                "percent": 3,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#303010",
+                "percent": 0,
+                "luminosity": 44.352
+            },
+            {
+                "colorStr": "#603010",
+                "percent": 2,
+                "luminosity": 58.70399999999999
+            },
+            {
+                "colorStr": "#f0100f0",
+                "percent": 0,
+                "luminosity": 82.86199999999998
+            },
+            {
+                "colorStr": "#a07040",
+                "percent": 0,
+                "luminosity": 120.88000000000001
+            },
+            {
+                "colorStr": "#909090",
+                "percent": 75,
+                "luminosity": 144.0
+            },
+            {
+                "colorStr": "#b09070",
+                "percent": 1,
+                "luminosity": 149.92
+            },
+            {
+                "colorStr": "#c0c0a0",
+                "percent": 9,
+                "luminosity": 188.352
+            },
+            {
+                "colorStr": "#e0d0c0",
+                "percent": 1,
+                "luminosity": 210.96
+            },
+            {
+                "colorStr": "#f0f0e0",
+                "percent": 9,
+                "luminosity": 238.176
+            }
+        ]
+    },
+    {
+        "filename": "r0002936.jpg",
+        "created": "18 April 2026 at 13:46",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/5.6",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1250",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 9,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#504030",
+                "percent": 3,
+                "luminosity": 66.96
+            },
+            {
+                "colorStr": "#907050",
+                "percent": 1,
+                "luminosity": 117.92
+            },
+            {
+                "colorStr": "#808080",
+                "percent": 1,
+                "luminosity": 127.99999999999999
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#b09070",
+                "percent": 29,
+                "luminosity": 149.92
+            },
+            {
+                "colorStr": "#a0a0a0",
+                "percent": 55,
+                "luminosity": 160.0
+            },
+            {
+                "colorStr": "#d0c0c0",
+                "percent": 1,
+                "luminosity": 196.784
+            },
+            {
+                "colorStr": "#f0f0f0",
+                "percent": 1,
+                "luminosity": 240.0
+            }
+        ]
+    },
+    {
+        "filename": "r0002949.jpg",
+        "created": "18 April 2026 at 14:00",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/4.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1600",
+        "palette": [
+            {
+                "colorStr": "#101010",
+                "percent": 15,
+                "luminosity": 15.999999999999998
+            },
+            {
+                "colorStr": "#303030",
+                "percent": 2,
+                "luminosity": 48.0
+            },
+            {
+                "colorStr": "#604030",
+                "percent": 0,
+                "luminosity": 71.74399999999999
+            },
+            {
+                "colorStr": "#706050",
+                "percent": 7,
+                "luminosity": 98.96000000000001
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#909090",
+                "percent": 0,
+                "luminosity": 144.0
+            },
+            {
+                "colorStr": "#b09070",
+                "percent": 4,
+                "luminosity": 149.92
+            },
+            {
+                "colorStr": "#c0b090",
+                "percent": 12,
+                "luminosity": 177.136
+            },
+            {
+                "colorStr": "#c0c0c0",
+                "percent": 58,
+                "luminosity": 192.0
+            },
+            {
+                "colorStr": "#e0e0d0",
+                "percent": 2,
+                "luminosity": 222.176
+            }
+        ]
+    },
+    {
+        "filename": "r0002983.jpg",
+        "created": "18 April 2026 at 16:41",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/4.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 3,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#403020",
+                "percent": 1,
+                "luminosity": 50.96
+            },
+            {
+                "colorStr": "#605040",
+                "percent": 8,
+                "luminosity": 82.96
+            },
+            {
+                "colorStr": "#807050",
+                "percent": 53,
+                "luminosity": 113.136
+            },
+            {
+                "colorStr": "#908080",
+                "percent": 0,
+                "luminosity": 132.784
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#b0a080",
+                "percent": 23,
+                "luminosity": 161.136
+            },
+            {
+                "colorStr": "#d0c0a0",
+                "percent": 3,
+                "luminosity": 193.136
+            },
+            {
+                "colorStr": "#e0e0d0",
+                "percent": 9,
+                "luminosity": 222.176
+            }
+        ]
+    },
+    {
+        "filename": "r0002997.jpg",
+        "created": "18 April 2026 at 17:01",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/2.8",
+        "exposure_program": "Normal",
+        "exposure_time": "1/125",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 7,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#203020",
+                "percent": 3,
+                "luminosity": 41.392
+            },
+            {
+                "colorStr": "#405030",
+                "percent": 24,
+                "luminosity": 71.56799999999998
+            },
+            {
+                "colorStr": "#f0100f0",
+                "percent": 0,
+                "luminosity": 82.86199999999998
+            },
+            {
+                "colorStr": "#607050",
+                "percent": 9,
+                "luminosity": 103.56800000000001
+            },
+            {
+                "colorStr": "#808070",
+                "percent": 23,
+                "luminosity": 126.17599999999999
+            },
+            {
+                "colorStr": "#90b080",
+                "percent": 0,
+                "luminosity": 160.96
+            },
+            {
+                "colorStr": "#b0b0a0",
+                "percent": 24,
+                "luminosity": 174.176
+            },
+            {
+                "colorStr": "#d0d0c0",
+                "percent": 4,
+                "luminosity": 206.176
+            },
+            {
+                "colorStr": "#f0f0e0",
+                "percent": 6,
+                "luminosity": 238.176
+            }
+        ]
+    },
+    {
+        "filename": "r0003034.jpg",
+        "created": "19 April 2026 at 09:38",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/4.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/250",
+        "palette": [
+            {
+                "colorStr": "#301010",
+                "percent": 1,
+                "luminosity": 25.568
+            },
+            {
+                "colorStr": "#503020",
+                "percent": 15,
+                "luminosity": 55.744
+            },
+            {
+                "colorStr": "#705040",
+                "percent": 65,
+                "luminosity": 87.744
+            },
+            {
+                "colorStr": "#907050",
+                "percent": 6,
+                "luminosity": 117.92
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#c09080",
+                "percent": 1,
+                "luminosity": 156.528
+            },
+            {
+                "colorStr": "#e0c0c0",
+                "percent": 0,
+                "luminosity": 201.568
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": 12,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0003038.jpg",
+        "created": "19 April 2026 at 09:40",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/4.5",
+        "exposure_program": "Normal",
+        "exposure_time": "1/250",
+        "palette": [
+            {
+                "colorStr": "#202020",
+                "percent": 30,
+                "luminosity": 31.999999999999996
+            },
+            {
+                "colorStr": "#504030",
+                "percent": 32,
+                "luminosity": 66.96
+            },
+            {
+                "colorStr": "#706050",
+                "percent": 8,
+                "luminosity": 98.96000000000001
+            },
+            {
+                "colorStr": "#a08070",
+                "percent": 1,
+                "luminosity": 135.744
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": 29,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0003050.jpg",
+        "created": "19 April 2026 at 11:01",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/3.2",
+        "exposure_program": "Normal",
+        "exposure_time": "1/2000",
+        "palette": [
+            {
+                "colorStr": "#101010",
+                "percent": 22,
+                "luminosity": 15.999999999999998
+            },
+            {
+                "colorStr": "#404040",
+                "percent": 25,
+                "luminosity": 63.99999999999999
+            },
+            {
+                "colorStr": "#606060",
+                "percent": 13,
+                "luminosity": 96.0
+            },
+            {
+                "colorStr": "#808070",
+                "percent": 2,
+                "luminosity": 126.17599999999999
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 1,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#a0a0a0",
+                "percent": 0,
+                "luminosity": 160.0
+            },
+            {
+                "colorStr": "#c0c0d0",
+                "percent": 0,
+                "luminosity": 193.82399999999998
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": 37,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0003076.jpg",
+        "created": "19 April 2026 at 11:21",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/4.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 10,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#302020",
+                "percent": 2,
+                "luminosity": 36.784
+            },
+            {
+                "colorStr": "#404040",
+                "percent": 51,
+                "luminosity": 63.99999999999999
+            },
+            {
+                "colorStr": "#606050",
+                "percent": 9,
+                "luminosity": 94.176
+            },
+            {
+                "colorStr": "#a07060",
+                "percent": 15,
+                "luminosity": 124.528
+            },
+            {
+                "colorStr": "#809080",
+                "percent": 2,
+                "luminosity": 137.392
+            },
+            {
+                "colorStr": "#b09080",
+                "percent": 1,
+                "luminosity": 151.744
+            },
+            {
+                "colorStr": "#c0b0a0",
+                "percent": 1,
+                "luminosity": 178.96
+            },
+            {
+                "colorStr": "#e0d0c0",
+                "percent": 0,
+                "luminosity": 210.96
+            },
+            {
+                "colorStr": "#f0f0f0",
+                "percent": 9,
+                "luminosity": 240.0
+            }
+        ]
+    },
+    {
+        "filename": "r0003131.jpg",
+        "created": "19 April 2026 at 13:32",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/4.5",
+        "exposure_program": "Normal",
+        "exposure_time": "1/2000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 2,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#202020",
+                "percent": 4,
+                "luminosity": 31.999999999999996
+            },
+            {
+                "colorStr": "#404040",
+                "percent": 16,
+                "luminosity": 63.99999999999999
+            },
+            {
+                "colorStr": "#206050",
+                "percent": 8,
+                "luminosity": 75.04
+            },
+            {
+                "colorStr": "#606060",
+                "percent": 4,
+                "luminosity": 96.0
+            },
+            {
+                "colorStr": "#208070",
+                "percent": 13,
+                "luminosity": 97.472
+            },
+            {
+                "colorStr": "#808080",
+                "percent": 16,
+                "luminosity": 127.99999999999999
+            },
+            {
+                "colorStr": "#b0b0b0",
+                "percent": 32,
+                "luminosity": 175.99999999999997
+            },
+            {
+                "colorStr": "#d0d0d0",
+                "percent": 1,
+                "luminosity": 207.99999999999997
+            },
+            {
+                "colorStr": "#f0f0f0",
+                "percent": 4,
+                "luminosity": 240.0
+            }
+        ]
+    },
+    {
+        "filename": "r0003142.jpg",
+        "created": "19 April 2026 at 13:38",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/5.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/2000",
+        "palette": [
+            {
+                "colorStr": "#606070",
+                "percent": 7,
+                "luminosity": 97.824
+            },
+            {
+                "colorStr": "#808080",
+                "percent": 78,
+                "luminosity": 127.99999999999999
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 1,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#a0a0a0",
+                "percent": 10,
+                "luminosity": 160.0
+            },
+            {
+                "colorStr": "#c0c0c0",
+                "percent": 4,
+                "luminosity": 192.0
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": 0,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0003159.jpg",
+        "created": "19 April 2026 at 14:19",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/3.5",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1250",
+        "palette": [
+            {
+                "colorStr": "#304020",
+                "percent": 1,
+                "luminosity": 55.568000000000005
+            },
+            {
+                "colorStr": "#604020",
+                "percent": 1,
+                "luminosity": 69.91999999999999
+            },
+            {
+                "colorStr": "#606040",
+                "percent": 9,
+                "luminosity": 92.352
+            },
+            {
+                "colorStr": "#808060",
+                "percent": 34,
+                "luminosity": 124.35199999999999
+            },
+            {
+                "colorStr": "#b09040",
+                "percent": 0,
+                "luminosity": 144.44799999999998
+            },
+            {
+                "colorStr": "#a0a080",
+                "percent": 10,
+                "luminosity": 156.352
+            },
+            {
+                "colorStr": "#b0b0c0",
+                "percent": 42,
+                "luminosity": 177.82399999999998
+            },
+            {
+                "colorStr": "#d0b070",
+                "percent": 1,
+                "luminosity": 178.272
+            },
+            {
+                "colorStr": "#d0d0c0",
+                "percent": 2,
+                "luminosity": 206.176
+            },
+            {
+                "colorStr": "#f0f0e0",
+                "percent": 0,
+                "luminosity": 238.176
+            }
+        ]
+    },
+    {
+        "filename": "r0003169.jpg",
+        "created": "19 April 2026 at 14:29",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/5.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#a03020",
+                "percent": 14,
+                "luminosity": 79.66399999999999
+            },
+            {
+                "colorStr": "#407090",
+                "percent": 2,
+                "luminosity": 101.29599999999999
+            },
+            {
+                "colorStr": "#c05030",
+                "percent": 4,
+                "luminosity": 109.83999999999999
+            },
+            {
+                "colorStr": "#4090b0",
+                "percent": 18,
+                "luminosity": 123.72799999999998
+            },
+            {
+                "colorStr": "#50b0d0",
+                "percent": 0,
+                "luminosity": 150.944
+            },
+            {
+                "colorStr": "#a0a0b0",
+                "percent": 2,
+                "luminosity": 161.82399999999998
+            },
+            {
+                "colorStr": "#d0a040",
+                "percent": 1,
+                "luminosity": 163.408
+            },
+            {
+                "colorStr": "#c0c0c0",
+                "percent": 43,
+                "luminosity": 192.0
+            },
+            {
+                "colorStr": "#e0c070",
+                "percent": 1,
+                "luminosity": 192.448
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": 15,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0003187.jpg",
+        "created": "19 April 2026 at 14:46",
+        "dimensions": "6000×4000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/5.6",
+        "exposure_program": "Normal",
+        "exposure_time": "1/500",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 7,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#202020",
+                "percent": 15,
+                "luminosity": 31.999999999999996
+            },
+            {
+                "colorStr": "#505040",
+                "percent": 31,
+                "luminosity": 78.176
+            },
+            {
+                "colorStr": "#f0100f0",
+                "percent": 0,
+                "luminosity": 82.86199999999998
+            },
+            {
+                "colorStr": "#808070",
+                "percent": 13,
+                "luminosity": 126.17599999999999
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#a0a090",
+                "percent": 5,
+                "luminosity": 158.176
+            },
+            {
+                "colorStr": "#c0c0b0",
+                "percent": 16,
+                "luminosity": 190.176
+            },
+            {
+                "colorStr": "#e0d0d0",
+                "percent": 1,
+                "luminosity": 212.784
+            },
+            {
+                "colorStr": "#f0f0f0",
+                "percent": 12,
+                "luminosity": 240.0
+            }
+        ]
+    },
+    {
+        "filename": "r0003206.jpg",
+        "created": "19 April 2026 at 20:48",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/2.8",
+        "exposure_program": "Normal",
+        "exposure_time": "1/30",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 8,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#203040",
+                "percent": 39,
+                "luminosity": 45.04
+            },
+            {
+                "colorStr": "#405060",
+                "percent": 31,
+                "luminosity": 77.03999999999999
+            },
+            {
+                "colorStr": "#607080",
+                "percent": 21,
+                "luminosity": 109.04
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 1,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#a090a0",
+                "percent": 0,
+                "luminosity": 150.608
+            },
+            {
+                "colorStr": "#e0d0e0",
+                "percent": 0,
+                "luminosity": 214.608
+            }
+        ]
+    },
+    {
+        "filename": "r0003209.jpg",
+        "created": "19 April 2026 at 20:49",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/2.8",
+        "exposure_program": "Normal",
+        "exposure_time": "1/30",
+        "palette": [
+            {
+                "colorStr": "#101010",
+                "percent": 97,
+                "luminosity": 15.999999999999998
+            },
+            {
+                "colorStr": "#403030",
+                "percent": 0,
+                "luminosity": 52.784
+            },
+            {
+                "colorStr": "#f0100100",
+                "percent": 0,
+                "luminosity": 81.26599999999999
+            },
+            {
+                "colorStr": "#705040",
+                "percent": 1,
+                "luminosity": 87.744
+            },
+            {
+                "colorStr": "#a07020",
+                "percent": 0,
+                "luminosity": 117.232
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 1,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#b09090",
+                "percent": 0,
+                "luminosity": 153.56799999999998
+            },
+            {
+                "colorStr": "#f0d0d0",
+                "percent": 0,
+                "luminosity": 217.56799999999998
+            },
+            {
+                "colorStr": "#f0f0f0",
+                "percent": 1,
+                "luminosity": 240.0
+            }
+        ]
+    },
+    {
+        "filename": "r0003273.jpg",
+        "created": "21 April 2026 at 10:01",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/3.2",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 4,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#303030",
+                "percent": 9,
+                "luminosity": 48.0
+            },
+            {
+                "colorStr": "#f0100f0",
+                "percent": 0,
+                "luminosity": 82.86199999999998
+            },
+            {
+                "colorStr": "#605040",
+                "percent": 11,
+                "luminosity": 82.96
+            },
+            {
+                "colorStr": "#807060",
+                "percent": 24,
+                "luminosity": 114.96
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 1,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#a0a090",
+                "percent": 13,
+                "luminosity": 158.176
+            },
+            {
+                "colorStr": "#c0c0b0",
+                "percent": 24,
+                "luminosity": 190.176
+            },
+            {
+                "colorStr": "#e0d0d0",
+                "percent": 1,
+                "luminosity": 212.784
+            },
+            {
+                "colorStr": "#f0f0f0",
+                "percent": 13,
+                "luminosity": 240.0
+            }
+        ]
+    },
+    {
+        "filename": "r0003274.jpg",
+        "created": "21 April 2026 at 10:01",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/4.5",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#101010",
+                "percent": 0,
+                "luminosity": 15.999999999999998
+            },
+            {
+                "colorStr": "#303020",
+                "percent": 3,
+                "luminosity": 46.176
+            },
+            {
+                "colorStr": "#505040",
+                "percent": 14,
+                "luminosity": 78.176
+            },
+            {
+                "colorStr": "#806050",
+                "percent": 0,
+                "luminosity": 103.744
+            },
+            {
+                "colorStr": "#808070",
+                "percent": 23,
+                "luminosity": 126.17599999999999
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 1,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#a0a090",
+                "percent": 10,
+                "luminosity": 158.176
+            },
+            {
+                "colorStr": "#c0c0c0",
+                "percent": 40,
+                "luminosity": 192.0
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": 9,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0003280.jpg",
+        "created": "21 April 2026 at 10:02",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/3.5",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 3,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#202020",
+                "percent": 32,
+                "luminosity": 31.999999999999996
+            },
+            {
+                "colorStr": "#404030",
+                "percent": 8,
+                "luminosity": 62.175999999999995
+            },
+            {
+                "colorStr": "#606040",
+                "percent": 1,
+                "luminosity": 92.352
+            },
+            {
+                "colorStr": "#807060",
+                "percent": 13,
+                "luminosity": 114.96
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 1,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#a09080",
+                "percent": 9,
+                "luminosity": 146.96
+            },
+            {
+                "colorStr": "#c0c0b0",
+                "percent": 7,
+                "luminosity": 190.176
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": 26,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0003290.jpg",
+        "created": "21 April 2026 at 10:10",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/3.2",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#202010",
+                "percent": 6,
+                "luminosity": 30.176
+            },
+            {
+                "colorStr": "#502020",
+                "percent": 0,
+                "luminosity": 46.352
+            },
+            {
+                "colorStr": "#404040",
+                "percent": 2,
+                "luminosity": 63.99999999999999
+            },
+            {
+                "colorStr": "#706060",
+                "percent": 4,
+                "luminosity": 100.784
+            },
+            {
+                "colorStr": "#908070",
+                "percent": 18,
+                "luminosity": 130.95999999999998
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#a0a0a0",
+                "percent": 2,
+                "luminosity": 160.0
+            },
+            {
+                "colorStr": "#e0b0a0",
+                "percent": 1,
+                "luminosity": 188.52800000000002
+            },
+            {
+                "colorStr": "#c0c0c0",
+                "percent": 24,
+                "luminosity": 192.0
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": 43,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0003299.jpg",
+        "created": "21 April 2026 at 10:12",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/2.8",
+        "exposure_program": "Normal",
+        "exposure_time": "1/800",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 18,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#302020",
+                "percent": 2,
+                "luminosity": 36.784
+            },
+            {
+                "colorStr": "#504030",
+                "percent": 12,
+                "luminosity": 66.96
+            },
+            {
+                "colorStr": "#706050",
+                "percent": 15,
+                "luminosity": 98.96000000000001
+            },
+            {
+                "colorStr": "#908070",
+                "percent": 33,
+                "luminosity": 130.95999999999998
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#b0a090",
+                "percent": 11,
+                "luminosity": 162.95999999999998
+            },
+            {
+                "colorStr": "#d0c0b0",
+                "percent": 6,
+                "luminosity": 194.95999999999998
+            },
+            {
+                "colorStr": "#f0f0100",
+                "percent": 0,
+                "luminosity": 214.464
+            },
+            {
+                "colorStr": "#f0e0d0",
+                "percent": 3,
+                "luminosity": 226.95999999999998
+            }
+        ]
+    },
+    {
+        "filename": "r0003304.jpg",
+        "created": "21 April 2026 at 10:12",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/4.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 8,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#202020",
+                "percent": 44,
+                "luminosity": 31.999999999999996
+            },
+            {
+                "colorStr": "#404030",
+                "percent": 5,
+                "luminosity": 62.175999999999995
+            },
+            {
+                "colorStr": "#605050",
+                "percent": 0,
+                "luminosity": 84.78399999999999
+            },
+            {
+                "colorStr": "#807060",
+                "percent": 3,
+                "luminosity": 114.96
+            },
+            {
+                "colorStr": "#888888",
+                "percent": -1,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#a09080",
+                "percent": 1,
+                "luminosity": 146.96
+            },
+            {
+                "colorStr": "#b0b0b0",
+                "percent": 33,
+                "luminosity": 175.99999999999997
+            },
+            {
+                "colorStr": "#e0d0c0",
+                "percent": 5,
+                "luminosity": 210.96
+            },
+            {
+                "colorStr": "#f0f0e0",
+                "percent": 2,
+                "luminosity": 238.176
+            }
+        ]
+    },
+    {
+        "filename": "r0003343.jpg",
+        "created": "22 April 2026 at 10:05",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/5.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1250",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 5,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#202020",
+                "percent": 2,
+                "luminosity": 31.999999999999996
+            },
+            {
+                "colorStr": "#404040",
+                "percent": 6,
+                "luminosity": 63.99999999999999
+            },
+            {
+                "colorStr": "#506060",
+                "percent": 3,
+                "luminosity": 91.216
+            },
+            {
+                "colorStr": "#708080",
+                "percent": 8,
+                "luminosity": 123.216
+            },
+            {
+                "colorStr": "#c09080",
+                "percent": 0,
+                "luminosity": 156.528
+            },
+            {
+                "colorStr": "#a0a0a0",
+                "percent": 4,
+                "luminosity": 160.0
+            },
+            {
+                "colorStr": "#d0b0a0",
+                "percent": 7,
+                "luminosity": 183.744
+            },
+            {
+                "colorStr": "#d0d0d0",
+                "percent": 56,
+                "luminosity": 207.99999999999997
+            },
+            {
+                "colorStr": "#f0f0f0",
+                "percent": 9,
+                "luminosity": 240.0
+            }
+        ]
+    },
+    {
+        "filename": "r0003351.jpg",
+        "created": "22 April 2026 at 10:19",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/8.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1250",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 11,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#f0100f0",
+                "percent": 0,
+                "luminosity": 82.86199999999998
+            },
+            {
+                "colorStr": "#705040",
+                "percent": 2,
+                "luminosity": 87.744
+            },
+            {
+                "colorStr": "#607070",
+                "percent": 5,
+                "luminosity": 107.21600000000001
+            },
+            {
+                "colorStr": "#907060",
+                "percent": 1,
+                "luminosity": 119.744
+            },
+            {
+                "colorStr": "#808090",
+                "percent": 12,
+                "luminosity": 129.82399999999998
+            },
+            {
+                "colorStr": "#b09070",
+                "percent": 2,
+                "luminosity": 149.92
+            },
+            {
+                "colorStr": "#a0a0a0",
+                "percent": 13,
+                "luminosity": 160.0
+            },
+            {
+                "colorStr": "#c0c0c0",
+                "percent": 33,
+                "luminosity": 192.0
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": 21,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0003397.jpg",
+        "created": "23 April 2026 at 10:22",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/5.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 53,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#202020",
+                "percent": 5,
+                "luminosity": 31.999999999999996
+            },
+            {
+                "colorStr": "#405030",
+                "percent": 3,
+                "luminosity": 71.56799999999998
+            },
+            {
+                "colorStr": "#f0100f0",
+                "percent": 4,
+                "luminosity": 82.86199999999998
+            },
+            {
+                "colorStr": "#508050",
+                "percent": 3,
+                "luminosity": 108.176
+            },
+            {
+                "colorStr": "#909060",
+                "percent": 1,
+                "luminosity": 138.528
+            },
+            {
+                "colorStr": "#a0b090",
+                "percent": 3,
+                "luminosity": 167.56799999999998
+            },
+            {
+                "colorStr": "#c0c0b0",
+                "percent": 6,
+                "luminosity": 190.176
+            },
+            {
+                "colorStr": "#f0f0100",
+                "percent": 1,
+                "luminosity": 214.464
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": 21,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0003409.jpg",
+        "created": "23 April 2026 at 10:25",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/5.6",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#101010",
+                "percent": 43,
+                "luminosity": 15.999999999999998
+            },
+            {
+                "colorStr": "#303020",
+                "percent": 14,
+                "luminosity": 46.176
+            },
+            {
+                "colorStr": "#605040",
+                "percent": 12,
+                "luminosity": 82.96
+            },
+            {
+                "colorStr": "#707060",
+                "percent": 3,
+                "luminosity": 110.176
+            },
+            {
+                "colorStr": "#6080a0",
+                "percent": 0,
+                "luminosity": 122.08000000000001
+            },
+            {
+                "colorStr": "#a09060",
+                "percent": 1,
+                "luminosity": 143.31199999999998
+            },
+            {
+                "colorStr": "#a09090",
+                "percent": 1,
+                "luminosity": 148.784
+            },
+            {
+                "colorStr": "#80a0b0",
+                "percent": 2,
+                "luminosity": 152.25599999999997
+            },
+            {
+                "colorStr": "#b0b0b0",
+                "percent": 20,
+                "luminosity": 175.99999999999997
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": 4,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0003413.jpg",
+        "created": "23 April 2026 at 10:26",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/2.8",
+        "exposure_program": "Normal",
+        "exposure_time": "1/640",
+        "palette": [
+            {
+                "colorStr": "#201010",
+                "percent": -1,
+                "luminosity": 20.784000000000002
+            },
+            {
+                "colorStr": "#403020",
+                "percent": 10,
+                "luminosity": 50.96
+            },
+            {
+                "colorStr": "#605040",
+                "percent": 29,
+                "luminosity": 82.96
+            },
+            {
+                "colorStr": "#906050",
+                "percent": 1,
+                "luminosity": 108.52799999999999
+            },
+            {
+                "colorStr": "#908070",
+                "percent": 30,
+                "luminosity": 130.95999999999998
+            },
+            {
+                "colorStr": "#b08050",
+                "percent": 1,
+                "luminosity": 136.88
+            },
+            {
+                "colorStr": "#c09080",
+                "percent": 20,
+                "luminosity": 156.528
+            },
+            {
+                "colorStr": "#c0b0a0",
+                "percent": 5,
+                "luminosity": 178.96
+            },
+            {
+                "colorStr": "#e0b080",
+                "percent": 1,
+                "luminosity": 184.88000000000002
+            },
+            {
+                "colorStr": "#f0e0c0",
+                "percent": 4,
+                "luminosity": 225.136
+            }
+        ]
+    },
+    {
+        "filename": "r0003437.jpg",
+        "created": "23 April 2026 at 10:32",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/5.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100f0",
+                "percent": 0,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#304060",
+                "percent": 0,
+                "luminosity": 62.864000000000004
+            },
+            {
+                "colorStr": "#406080",
+                "percent": 47,
+                "luminosity": 90.08
+            },
+            {
+                "colorStr": "#708090",
+                "percent": 3,
+                "luminosity": 125.03999999999999
+            },
+            {
+                "colorStr": "#908050",
+                "percent": 1,
+                "luminosity": 127.312
+            },
+            {
+                "colorStr": "#c09060",
+                "percent": 0,
+                "luminosity": 152.87999999999997
+            },
+            {
+                "colorStr": "#a0a0a0",
+                "percent": 9,
+                "luminosity": 160.0
+            },
+            {
+                "colorStr": "#d0c080",
+                "percent": 0,
+                "luminosity": 189.488
+            },
+            {
+                "colorStr": "#c0c0c0",
+                "percent": 26,
+                "luminosity": 192.0
+            },
+            {
+                "colorStr": "#e0e0d0",
+                "percent": 14,
+                "luminosity": 222.176
+            }
+        ]
+    },
+    {
+        "filename": "r0003444.jpg",
+        "created": "23 April 2026 at 10:39",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/5.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100f0",
+                "percent": 25,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#404030",
+                "percent": 1,
+                "luminosity": 62.175999999999995
+            },
+            {
+                "colorStr": "#707060",
+                "percent": 5,
+                "luminosity": 110.176
+            },
+            {
+                "colorStr": "#7090b0",
+                "percent": 2,
+                "luminosity": 138.07999999999998
+            },
+            {
+                "colorStr": "#a09080",
+                "percent": 3,
+                "luminosity": 146.96
+            },
+            {
+                "colorStr": "#90b0d0",
+                "percent": 6,
+                "luminosity": 170.07999999999998
+            },
+            {
+                "colorStr": "#c0b0a0",
+                "percent": 2,
+                "luminosity": 178.96
+            },
+            {
+                "colorStr": "#b0d0e0",
+                "percent": 22,
+                "luminosity": 200.25599999999997
+            },
+            {
+                "colorStr": "#e0d0c0",
+                "percent": 7,
+                "luminosity": 210.96
+            },
+            {
+                "colorStr": "#f0f0e0",
+                "percent": 27,
+                "luminosity": 238.176
+            }
+        ]
+    },
+    {
+        "filename": "r0003447.jpg",
+        "created": "23 April 2026 at 10:40",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/4.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 37,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#303020",
+                "percent": 1,
+                "luminosity": 46.176
+            },
+            {
+                "colorStr": "#605040",
+                "percent": 7,
+                "luminosity": 82.96
+            },
+            {
+                "colorStr": "#807060",
+                "percent": 27,
+                "luminosity": 114.96
+            },
+            {
+                "colorStr": "#7090b0",
+                "percent": 8,
+                "luminosity": 138.07999999999998
+            },
+            {
+                "colorStr": "#a0a080",
+                "percent": 10,
+                "luminosity": 156.352
+            },
+            {
+                "colorStr": "#90b0c0",
+                "percent": 5,
+                "luminosity": 168.256
+            },
+            {
+                "colorStr": "#c0c0a0",
+                "percent": 1,
+                "luminosity": 188.352
+            },
+            {
+                "colorStr": "#e0d0c0",
+                "percent": 1,
+                "luminosity": 210.96
+            },
+            {
+                "colorStr": "#f0f0e0",
+                "percent": 3,
+                "luminosity": 238.176
+            }
+        ]
+    },
+    {
+        "filename": "r0003451.jpg",
+        "created": "23 April 2026 at 10:41",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/2.8",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1600",
+        "palette": [
+            {
+                "colorStr": "#201010",
+                "percent": 10,
+                "luminosity": 20.784000000000002
+            },
+            {
+                "colorStr": "#504030",
+                "percent": 15,
+                "luminosity": 66.96
+            },
+            {
+                "colorStr": "#406080",
+                "percent": 6,
+                "luminosity": 90.08
+            },
+            {
+                "colorStr": "#806050",
+                "percent": 9,
+                "luminosity": 103.744
+            },
+            {
+                "colorStr": "#6080a0",
+                "percent": 30,
+                "luminosity": 122.08000000000001
+            },
+            {
+                "colorStr": "#808080",
+                "percent": 16,
+                "luminosity": 127.99999999999999
+            },
+            {
+                "colorStr": "#b07060",
+                "percent": 0,
+                "luminosity": 129.31199999999998
+            },
+            {
+                "colorStr": "#80a0c0",
+                "percent": 7,
+                "luminosity": 154.07999999999998
+            },
+            {
+                "colorStr": "#b0a090",
+                "percent": 4,
+                "luminosity": 162.95999999999998
+            },
+            {
+                "colorStr": "#b0b0c0",
+                "percent": 3,
+                "luminosity": 177.82399999999998
+            }
+        ]
+    },
+    {
+        "filename": "r0003452.jpg",
+        "created": "23 April 2026 at 10:41",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/2.8",
+        "exposure_program": "Normal",
+        "exposure_time": "1/2000",
+        "palette": [
+            {
+                "colorStr": "#201010",
+                "percent": 1,
+                "luminosity": 20.784000000000002
+            },
+            {
+                "colorStr": "#403020",
+                "percent": 5,
+                "luminosity": 50.96
+            },
+            {
+                "colorStr": "#304060",
+                "percent": 8,
+                "luminosity": 62.864000000000004
+            },
+            {
+                "colorStr": "#705040",
+                "percent": 11,
+                "luminosity": 87.744
+            },
+            {
+                "colorStr": "#507090",
+                "percent": 30,
+                "luminosity": 106.08
+            },
+            {
+                "colorStr": "#808080",
+                "percent": 11,
+                "luminosity": 127.99999999999999
+            },
+            {
+                "colorStr": "#a08060",
+                "percent": 1,
+                "luminosity": 133.92
+            },
+            {
+                "colorStr": "#7090b0",
+                "percent": 3,
+                "luminosity": 138.07999999999998
+            },
+            {
+                "colorStr": "#a0a0a0",
+                "percent": 29,
+                "luminosity": 160.0
+            },
+            {
+                "colorStr": "#b0c0c0",
+                "percent": 1,
+                "luminosity": 187.21599999999998
+            }
+        ]
+    },
+    {
+        "filename": "r0003456.jpg",
+        "created": "23 April 2026 at 10:41",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/3.2",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1250",
+        "palette": [
+            {
+                "colorStr": "#201010",
+                "percent": 11,
+                "luminosity": 20.784000000000002
+            },
+            {
+                "colorStr": "#604030",
+                "percent": 7,
+                "luminosity": 71.74399999999999
+            },
+            {
+                "colorStr": "#806050",
+                "percent": 17,
+                "luminosity": 103.744
+            },
+            {
+                "colorStr": "#607090",
+                "percent": 1,
+                "luminosity": 110.864
+            },
+            {
+                "colorStr": "#7090b0",
+                "percent": 25,
+                "luminosity": 138.07999999999998
+            },
+            {
+                "colorStr": "#b09080",
+                "percent": 18,
+                "luminosity": 151.744
+            },
+            {
+                "colorStr": "#c0b0a0",
+                "percent": 6,
+                "luminosity": 178.96
+            },
+            {
+                "colorStr": "#90c0d0",
+                "percent": 14,
+                "luminosity": 179.47199999999998
+            },
+            {
+                "colorStr": "#c0d0e0",
+                "percent": -1,
+                "luminosity": 205.04
+            },
+            {
+                "colorStr": "#e0d0c0",
+                "percent": 2,
+                "luminosity": 210.96
+            }
+        ]
+    },
+    {
+        "filename": "r0003466.jpg",
+        "created": "23 April 2026 at 10:43",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/4.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 5,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#405070",
+                "percent": 1,
+                "luminosity": 78.86399999999999
+            },
+            {
+                "colorStr": "#f0100f0",
+                "percent": 2,
+                "luminosity": 82.86199999999998
+            },
+            {
+                "colorStr": "#507090",
+                "percent": 29,
+                "luminosity": 106.08
+            },
+            {
+                "colorStr": "#809070",
+                "percent": 2,
+                "luminosity": 135.56799999999998
+            },
+            {
+                "colorStr": "#7090b0",
+                "percent": 11,
+                "luminosity": 138.07999999999998
+            },
+            {
+                "colorStr": "#a0b090",
+                "percent": 10,
+                "luminosity": 167.56799999999998
+            },
+            {
+                "colorStr": "#c0c0b0",
+                "percent": 23,
+                "luminosity": 190.176
+            },
+            {
+                "colorStr": "#d0e0d0",
+                "percent": 1,
+                "luminosity": 217.392
+            },
+            {
+                "colorStr": "#f0f0f0",
+                "percent": 16,
+                "luminosity": 240.0
+            }
+        ]
+    },
+    {
+        "filename": "r0003467.jpg",
+        "created": "23 April 2026 at 10:43",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/3.2",
+        "exposure_program": "Normal",
+        "exposure_time": "1/2000",
+        "palette": [
+            {
+                "colorStr": "#101000",
+                "percent": 0,
+                "luminosity": 14.175999999999998
+            },
+            {
+                "colorStr": "#302020",
+                "percent": 8,
+                "luminosity": 36.784
+            },
+            {
+                "colorStr": "#504040",
+                "percent": 4,
+                "luminosity": 68.784
+            },
+            {
+                "colorStr": "#305070",
+                "percent": 1,
+                "luminosity": 74.08
+            },
+            {
+                "colorStr": "#706050",
+                "percent": 1,
+                "luminosity": 98.96000000000001
+            },
+            {
+                "colorStr": "#507090",
+                "percent": 22,
+                "luminosity": 106.08
+            },
+            {
+                "colorStr": "#a07060",
+                "percent": 0,
+                "luminosity": 124.528
+            },
+            {
+                "colorStr": "#808080",
+                "percent": 50,
+                "luminosity": 127.99999999999999
+            },
+            {
+                "colorStr": "#b0b0b0",
+                "percent": 12,
+                "luminosity": 175.99999999999997
+            },
+            {
+                "colorStr": "#d0d0d0",
+                "percent": 2,
+                "luminosity": 207.99999999999997
+            }
+        ]
+    },
+    {
+        "filename": "r0003511.jpg",
+        "created": "23 April 2026 at 11:28",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/3.5",
+        "exposure_program": "Normal",
+        "exposure_time": "1/2000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 3,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#202020",
+                "percent": 15,
+                "luminosity": 31.999999999999996
+            },
+            {
+                "colorStr": "#404040",
+                "percent": 34,
+                "luminosity": 63.99999999999999
+            },
+            {
+                "colorStr": "#f0100f0",
+                "percent": 1,
+                "luminosity": 82.86199999999998
+            },
+            {
+                "colorStr": "#606060",
+                "percent": 11,
+                "luminosity": 96.0
+            },
+            {
+                "colorStr": "#808080",
+                "percent": 2,
+                "luminosity": 127.99999999999999
+            },
+            {
+                "colorStr": "#a0a0a0",
+                "percent": 0,
+                "luminosity": 160.0
+            },
+            {
+                "colorStr": "#a0c0d0",
+                "percent": 8,
+                "luminosity": 184.25599999999997
+            },
+            {
+                "colorStr": "#d0d0d0",
+                "percent": 1,
+                "luminosity": 207.99999999999997
+            },
+            {
+                "colorStr": "#f0f0f0",
+                "percent": 25,
+                "luminosity": 240.0
+            }
+        ]
+    },
+    {
+        "filename": "r0003519.jpg",
+        "created": "23 April 2026 at 11:30",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/5.6",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 3,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#404030",
+                "percent": 1,
+                "luminosity": 62.175999999999995
+            },
+            {
+                "colorStr": "#606050",
+                "percent": 1,
+                "luminosity": 94.176
+            },
+            {
+                "colorStr": "#607090",
+                "percent": 1,
+                "luminosity": 110.864
+            },
+            {
+                "colorStr": "#908070",
+                "percent": 9,
+                "luminosity": 130.95999999999998
+            },
+            {
+                "colorStr": "#7090b0",
+                "percent": 9,
+                "luminosity": 138.07999999999998
+            },
+            {
+                "colorStr": "#a0a0a0",
+                "percent": 17,
+                "luminosity": 160.0
+            },
+            {
+                "colorStr": "#90b0d0",
+                "percent": 3,
+                "luminosity": 170.07999999999998
+            },
+            {
+                "colorStr": "#c0c0c0",
+                "percent": 45,
+                "luminosity": 192.0
+            },
+            {
+                "colorStr": "#f0f0f0",
+                "percent": 11,
+                "luminosity": 240.0
+            }
+        ]
+    },
+    {
+        "filename": "r0003521.jpg",
+        "created": "23 April 2026 at 11:30",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/5.6",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#202020",
+                "percent": 2,
+                "luminosity": 31.999999999999996
+            },
+            {
+                "colorStr": "#404030",
+                "percent": 7,
+                "luminosity": 62.175999999999995
+            },
+            {
+                "colorStr": "#605050",
+                "percent": 1,
+                "luminosity": 84.78399999999999
+            },
+            {
+                "colorStr": "#607090",
+                "percent": -1,
+                "luminosity": 110.864
+            },
+            {
+                "colorStr": "#807060",
+                "percent": 17,
+                "luminosity": 114.96
+            },
+            {
+                "colorStr": "#7090b0",
+                "percent": 20,
+                "luminosity": 138.07999999999998
+            },
+            {
+                "colorStr": "#a09080",
+                "percent": 18,
+                "luminosity": 146.96
+            },
+            {
+                "colorStr": "#90b0d0",
+                "percent": 4,
+                "luminosity": 170.07999999999998
+            },
+            {
+                "colorStr": "#c0c0c0",
+                "percent": 31,
+                "luminosity": 192.0
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": 1,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0003523.jpg",
+        "created": "23 April 2026 at 11:30",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/5.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 20,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#202020",
+                "percent": 3,
+                "luminosity": 31.999999999999996
+            },
+            {
+                "colorStr": "#504040",
+                "percent": 3,
+                "luminosity": 68.784
+            },
+            {
+                "colorStr": "#506080",
+                "percent": 10,
+                "luminosity": 94.86399999999999
+            },
+            {
+                "colorStr": "#807060",
+                "percent": 2,
+                "luminosity": 114.96
+            },
+            {
+                "colorStr": "#7090a0",
+                "percent": 6,
+                "luminosity": 136.256
+            },
+            {
+                "colorStr": "#a09080",
+                "percent": 1,
+                "luminosity": 146.96
+            },
+            {
+                "colorStr": "#a0a0b0",
+                "percent": 13,
+                "luminosity": 161.82399999999998
+            },
+            {
+                "colorStr": "#c0c0c0",
+                "percent": 22,
+                "luminosity": 192.0
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": 20,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0003533.jpg",
+        "created": "23 April 2026 at 11:32",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/5.6",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1250",
+        "palette": [
+            {
+                "colorStr": "#202010",
+                "percent": 5,
+                "luminosity": 30.176
+            },
+            {
+                "colorStr": "#403030",
+                "percent": 1,
+                "luminosity": 52.784
+            },
+            {
+                "colorStr": "#605040",
+                "percent": 4,
+                "luminosity": 82.96
+            },
+            {
+                "colorStr": "#406080",
+                "percent": 4,
+                "luminosity": 90.08
+            },
+            {
+                "colorStr": "#807060",
+                "percent": 15,
+                "luminosity": 114.96
+            },
+            {
+                "colorStr": "#6080a0",
+                "percent": 35,
+                "luminosity": 122.08000000000001
+            },
+            {
+                "colorStr": "#80a0c0",
+                "percent": 1,
+                "luminosity": 154.07999999999998
+            },
+            {
+                "colorStr": "#a0a0a0",
+                "percent": 8,
+                "luminosity": 160.0
+            },
+            {
+                "colorStr": "#c0c0c0",
+                "percent": 22,
+                "luminosity": 192.0
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": 5,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0003536.jpg",
+        "created": "23 April 2026 at 11:32",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/3.5",
+        "exposure_program": "Normal",
+        "exposure_time": "1/2500",
+        "palette": [
+            {
+                "colorStr": "#101010",
+                "percent": 6,
+                "luminosity": 15.999999999999998
+            },
+            {
+                "colorStr": "#402010",
+                "percent": 0,
+                "luminosity": 39.744
+            },
+            {
+                "colorStr": "#504030",
+                "percent": 6,
+                "luminosity": 66.96
+            },
+            {
+                "colorStr": "#807060",
+                "percent": 27,
+                "luminosity": 114.96
+            },
+            {
+                "colorStr": "#7090b0",
+                "percent": 26,
+                "luminosity": 138.07999999999998
+            },
+            {
+                "colorStr": "#a09070",
+                "percent": 22,
+                "luminosity": 145.136
+            },
+            {
+                "colorStr": "#90b0d0",
+                "percent": 4,
+                "luminosity": 170.07999999999998
+            },
+            {
+                "colorStr": "#c0b090",
+                "percent": 4,
+                "luminosity": 177.136
+            },
+            {
+                "colorStr": "#c0c0d0",
+                "percent": 1,
+                "luminosity": 193.82399999999998
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": 4,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0003568.jpg",
+        "created": "23 April 2026 at 11:51",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/3.2",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1250",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 4,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#303030",
+                "percent": 2,
+                "luminosity": 48.0
+            },
+            {
+                "colorStr": "#505050",
+                "percent": 21,
+                "luminosity": 80.0
+            },
+            {
+                "colorStr": "#f0100100",
+                "percent": 3,
+                "luminosity": 81.26599999999999
+            },
+            {
+                "colorStr": "#807050",
+                "percent": 1,
+                "luminosity": 113.136
+            },
+            {
+                "colorStr": "#808080",
+                "percent": 28,
+                "luminosity": 127.99999999999999
+            },
+            {
+                "colorStr": "#b0b0a0",
+                "percent": 30,
+                "luminosity": 174.176
+            },
+            {
+                "colorStr": "#d0d0c0",
+                "percent": 8,
+                "luminosity": 206.176
+            },
+            {
+                "colorStr": "#f0f0100",
+                "percent": 0,
+                "luminosity": 214.464
+            },
+            {
+                "colorStr": "#d0e0f0",
+                "percent": 3,
+                "luminosity": 221.04000000000002
+            }
+        ]
+    },
+    {
+        "filename": "r0003584.jpg",
+        "created": "23 April 2026 at 11:52",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/3.5",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 6,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#202020",
+                "percent": 20,
+                "luminosity": 31.999999999999996
+            },
+            {
+                "colorStr": "#404040",
+                "percent": 5,
+                "luminosity": 63.99999999999999
+            },
+            {
+                "colorStr": "#f0100100",
+                "percent": 4,
+                "luminosity": 81.26599999999999
+            },
+            {
+                "colorStr": "#606060",
+                "percent": 27,
+                "luminosity": 96.0
+            },
+            {
+                "colorStr": "#808080",
+                "percent": 13,
+                "luminosity": 127.99999999999999
+            },
+            {
+                "colorStr": "#a0a0a0",
+                "percent": 3,
+                "luminosity": 160.0
+            },
+            {
+                "colorStr": "#d0b0a0",
+                "percent": 3,
+                "luminosity": 183.744
+            },
+            {
+                "colorStr": "#c0d0c0",
+                "percent": 5,
+                "luminosity": 201.392
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": 14,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0003596.jpg",
+        "created": "23 April 2026 at 11:55",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/5.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 14,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#303030",
+                "percent": 3,
+                "luminosity": 48.0
+            },
+            {
+                "colorStr": "#505050",
+                "percent": 7,
+                "luminosity": 80.0
+            },
+            {
+                "colorStr": "#f0100100",
+                "percent": 4,
+                "luminosity": 81.26599999999999
+            },
+            {
+                "colorStr": "#808080",
+                "percent": 12,
+                "luminosity": 127.99999999999999
+            },
+            {
+                "colorStr": "#a0a0a0",
+                "percent": 7,
+                "luminosity": 160.0
+            },
+            {
+                "colorStr": "#c0c0c0",
+                "percent": 7,
+                "luminosity": 192.0
+            },
+            {
+                "colorStr": "#c0e0e0",
+                "percent": 7,
+                "luminosity": 214.43200000000002
+            },
+            {
+                "colorStr": "#f0f0100",
+                "percent": 1,
+                "luminosity": 214.464
+            },
+            {
+                "colorStr": "#f0f0f0",
+                "percent": 38,
+                "luminosity": 240.0
+            }
+        ]
+    },
+    {
+        "filename": "r0003604.jpg",
+        "created": "23 April 2026 at 11:58",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/5.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#101010",
+                "percent": 12,
+                "luminosity": 15.999999999999998
+            },
+            {
+                "colorStr": "#303030",
+                "percent": 5,
+                "luminosity": 48.0
+            },
+            {
+                "colorStr": "#605050",
+                "percent": 4,
+                "luminosity": 84.78399999999999
+            },
+            {
+                "colorStr": "#707070",
+                "percent": 20,
+                "luminosity": 112.0
+            },
+            {
+                "colorStr": "#907050",
+                "percent": 0,
+                "luminosity": 117.92
+            },
+            {
+                "colorStr": "#888888",
+                "percent": 0,
+                "luminosity": 136.0
+            },
+            {
+                "colorStr": "#909090",
+                "percent": 11,
+                "luminosity": 144.0
+            },
+            {
+                "colorStr": "#90b0c0",
+                "percent": 2,
+                "luminosity": 168.256
+            },
+            {
+                "colorStr": "#c0c0c0",
+                "percent": 13,
+                "luminosity": 192.0
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": 33,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0003610.jpg",
+        "created": "23 April 2026 at 11:59",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/5.6",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#101010",
+                "percent": 26,
+                "luminosity": 15.999999999999998
+            },
+            {
+                "colorStr": "#303030",
+                "percent": 5,
+                "luminosity": 48.0
+            },
+            {
+                "colorStr": "#604040",
+                "percent": 0,
+                "luminosity": 73.568
+            },
+            {
+                "colorStr": "#606060",
+                "percent": 5,
+                "luminosity": 96.0
+            },
+            {
+                "colorStr": "#808080",
+                "percent": 5,
+                "luminosity": 127.99999999999999
+            },
+            {
+                "colorStr": "#a0a0a0",
+                "percent": 1,
+                "luminosity": 160.0
+            },
+            {
+                "colorStr": "#b0c0d0",
+                "percent": 10,
+                "luminosity": 189.03999999999996
+            },
+            {
+                "colorStr": "#d0c0a0",
+                "percent": 1,
+                "luminosity": 193.136
+            },
+            {
+                "colorStr": "#f0f0100",
+                "percent": 0,
+                "luminosity": 214.464
+            },
+            {
+                "colorStr": "#e0e0e0",
+                "percent": 47,
+                "luminosity": 224.0
+            }
+        ]
+    },
+    {
+        "filename": "r0003626.jpg",
+        "created": "23 April 2026 at 14:35",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/2.8",
+        "exposure_program": "Normal",
+        "exposure_time": "1/2000",
+        "palette": [
+            {
+                "colorStr": "#202010",
+                "percent": 24,
+                "luminosity": 30.176
+            },
+            {
+                "colorStr": "#404020",
+                "percent": 2,
+                "luminosity": 60.352
+            },
+            {
+                "colorStr": "#605040",
+                "percent": 8,
+                "luminosity": 82.96
+            },
+            {
+                "colorStr": "#807060",
+                "percent": 8,
+                "luminosity": 114.96
+            },
+            {
+                "colorStr": "#80a060",
+                "percent": 0,
+                "luminosity": 143.13599999999997
+            },
+            {
+                "colorStr": "#a09080",
+                "percent": 27,
+                "luminosity": 146.96
+            },
+            {
+                "colorStr": "#90b0d0",
+                "percent": 5,
+                "luminosity": 170.07999999999998
+            },
+            {
+                "colorStr": "#c0b0a0",
+                "percent": 13,
+                "luminosity": 178.96
+            },
+            {
+                "colorStr": "#d0d0c0",
+                "percent": 9,
+                "luminosity": 206.176
+            },
+            {
+                "colorStr": "#f0f0e0",
+                "percent": 4,
+                "luminosity": 238.176
+            }
+        ]
+    },
+    {
+        "filename": "r0003633.jpg",
+        "created": "23 April 2026 at 15:05",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/4.5",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 16,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#204050",
+                "percent": 13,
+                "luminosity": 56.256
+            },
+            {
+                "colorStr": "#206070",
+                "percent": 4,
+                "luminosity": 78.688
+            },
+            {
+                "colorStr": "#807060",
+                "percent": 0,
+                "luminosity": 114.96
+            },
+            {
+                "colorStr": "#6080a0",
+                "percent": 35,
+                "luminosity": 122.08000000000001
+            },
+            {
+                "colorStr": "#a09080",
+                "percent": 2,
+                "luminosity": 146.96
+            },
+            {
+                "colorStr": "#90b0c0",
+                "percent": 23,
+                "luminosity": 168.256
+            },
+            {
+                "colorStr": "#c0b0a0",
+                "percent": 3,
+                "luminosity": 178.96
+            },
+            {
+                "colorStr": "#e0d0c0",
+                "percent": 2,
+                "luminosity": 210.96
+            },
+            {
+                "colorStr": "#f0f0f0",
+                "percent": 2,
+                "luminosity": 240.0
+            }
+        ]
+    },
+    {
+        "filename": "r0003654.jpg",
+        "created": "23 April 2026 at 15:12",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/2.8",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#202020",
+                "percent": 12,
+                "luminosity": 31.999999999999996
+            },
+            {
+                "colorStr": "#404030",
+                "percent": 2,
+                "luminosity": 62.175999999999995
+            },
+            {
+                "colorStr": "#606050",
+                "percent": 4,
+                "luminosity": 94.176
+            },
+            {
+                "colorStr": "#607090",
+                "percent": 2,
+                "luminosity": 110.864
+            },
+            {
+                "colorStr": "#907060",
+                "percent": 0,
+                "luminosity": 119.744
+            },
+            {
+                "colorStr": "#7090b0",
+                "percent": 59,
+                "luminosity": 138.07999999999998
+            },
+            {
+                "colorStr": "#a09080",
+                "percent": 5,
+                "luminosity": 146.96
+            },
+            {
+                "colorStr": "#80b0d0",
+                "percent": 13,
+                "luminosity": 165.296
+            },
+            {
+                "colorStr": "#d0c0b0",
+                "percent": 3,
+                "luminosity": 194.95999999999998
+            },
+            {
+                "colorStr": "#e0e0d0",
+                "percent": 0,
+                "luminosity": 222.176
+            }
+        ]
+    },
+    {
+        "filename": "r0003683.jpg",
+        "created": "23 April 2026 at 16:33",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/4.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 2,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#604030",
+                "percent": 4,
+                "luminosity": 71.74399999999999
+            },
+            {
+                "colorStr": "#806050",
+                "percent": 3,
+                "luminosity": 103.744
+            },
+            {
+                "colorStr": "#6080a0",
+                "percent": 32,
+                "luminosity": 122.08000000000001
+            },
+            {
+                "colorStr": "#a08060",
+                "percent": 7,
+                "luminosity": 133.92
+            },
+            {
+                "colorStr": "#80a0c0",
+                "percent": 6,
+                "luminosity": 154.07999999999998
+            },
+            {
+                "colorStr": "#b0a080",
+                "percent": 2,
+                "luminosity": 161.136
+            },
+            {
+                "colorStr": "#a0c0d0",
+                "percent": 32,
+                "luminosity": 184.25599999999997
+            },
+            {
+                "colorStr": "#e0d0b0",
+                "percent": 3,
+                "luminosity": 209.136
+            },
+            {
+                "colorStr": "#f0f0e0",
+                "percent": 9,
+                "luminosity": 238.176
+            }
+        ]
+    },
+    {
+        "filename": "r0003689.jpg",
+        "created": "23 April 2026 at 16:43",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/4.0",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#304060",
+                "percent": 19,
+                "luminosity": 62.864000000000004
+            },
+            {
+                "colorStr": "#605040",
+                "percent": 1,
+                "luminosity": 82.96
+            },
+            {
+                "colorStr": "#406080",
+                "percent": 4,
+                "luminosity": 90.08
+            },
+            {
+                "colorStr": "#807060",
+                "percent": 7,
+                "luminosity": 114.96
+            },
+            {
+                "colorStr": "#6080a0",
+                "percent": 33,
+                "luminosity": 122.08000000000001
+            },
+            {
+                "colorStr": "#a09060",
+                "percent": 4,
+                "luminosity": 143.31199999999998
+            },
+            {
+                "colorStr": "#90b0c0",
+                "percent": 17,
+                "luminosity": 168.256
+            },
+            {
+                "colorStr": "#c0b080",
+                "percent": 7,
+                "luminosity": 175.312
+            },
+            {
+                "colorStr": "#d0c0b0",
+                "percent": 1,
+                "luminosity": 194.95999999999998
+            },
+            {
+                "colorStr": "#f0e0c0",
+                "percent": 7,
+                "luminosity": 225.136
+            }
+        ]
+    },
+    {
+        "filename": "r0003690.jpg",
+        "created": "23 April 2026 at 16:58",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/7.1",
+        "exposure_program": "Normal",
+        "exposure_time": "1/1000",
+        "palette": [
+            {
+                "colorStr": "#201010",
+                "percent": 0,
+                "luminosity": 20.784000000000002
+            },
+            {
+                "colorStr": "#605040",
+                "percent": 4,
+                "luminosity": 82.96
+            },
+            {
+                "colorStr": "#406070",
+                "percent": 9,
+                "luminosity": 88.256
+            },
+            {
+                "colorStr": "#807060",
+                "percent": 9,
+                "luminosity": 114.96
+            },
+            {
+                "colorStr": "#608090",
+                "percent": 9,
+                "luminosity": 120.256
+            },
+            {
+                "colorStr": "#a09080",
+                "percent": 41,
+                "luminosity": 146.96
+            },
+            {
+                "colorStr": "#90a0b0",
+                "percent": 4,
+                "luminosity": 157.04
+            },
+            {
+                "colorStr": "#c0b0a0",
+                "percent": 15,
+                "luminosity": 178.96
+            },
+            {
+                "colorStr": "#b0c0d0",
+                "percent": 7,
+                "luminosity": 189.03999999999996
+            },
+            {
+                "colorStr": "#d0e0e0",
+                "percent": 2,
+                "luminosity": 219.216
+            }
+        ]
+    },
+    {
+        "filename": "r0003703.jpg",
+        "created": "23 April 2026 at 17:00",
+        "dimensions": "4000×6000",
+        "make": "RICOH IMAGING COMPANY, LTD.  ",
+        "model": "RICOH GR IIIx HDF  ",
+        "color_space": "RGB",
+        "color_profile": "sRGB IEC61966-2.1",
+        "focal_length": "26 mm",
+        "alpha_channel": "No",
+        "metering_mode": "Pattern",
+        "f_number": "f/4.5",
+        "exposure_program": "Normal",
+        "exposure_time": "1/2000",
+        "palette": [
+            {
+                "colorStr": "#100100100",
+                "percent": 4,
+                "luminosity": 5.3709999999999996
+            },
+            {
+                "colorStr": "#302020",
+                "percent": 1,
+                "luminosity": 36.784
+            },
+            {
+                "colorStr": "#504040",
+                "percent": 6,
+                "luminosity": 68.784
+            },
+            {
+                "colorStr": "#f0100100",
+                "percent": -1,
+                "luminosity": 81.26599999999999
+            },
+            {
+                "colorStr": "#706050",
+                "percent": 35,
+                "luminosity": 98.96000000000001
+            },
+            {
+                "colorStr": "#608080",
+                "percent": 2,
+                "luminosity": 118.432
+            },
+            {
+                "colorStr": "#909090",
+                "percent": 21,
+                "luminosity": 144.0
+            },
+            {
+                "colorStr": "#a0b0b0",
+                "percent": 6,
+                "luminosity": 171.21599999999998
+            },
+            {
+                "colorStr": "#d0d0d0",
+                "percent": 24,
+                "luminosity": 207.99999999999997
+            },
+            {
+                "colorStr": "#f0f0f0",
+                "percent": 2,
+                "luminosity": 240.0
+            }
+        ]
+    }
+]
