@@ -10,17 +10,15 @@
             --gutter: 10px;
             --margin: 10px;
             --font-size: 6pt;
-            --footer-height: 0px; 
+            --footer-height: 150px; /* Fallback che viene sovrascritto dal JS */
         }
 
-        * { box-sizing: border-box; margin: 0; padding: 0; }
-
-        /* --- SCROLL MAGNETICO --- */
-        html.snap-scroll {
-            scroll-snap-type: y mandatory;
-            /* La calamita centrerà l'immagine calcolando lo spazio esatto tra il footer e il top dello schermo */
-            scroll-padding-bottom: var(--footer-height);
-            scroll-padding-top: var(--margin);
+        /* Uccide ogni ancoraggio nativo dei browser mobili */
+        *, *::before, *::after {
+            box-sizing: border-box; 
+            margin: 0; 
+            padding: 0;
+            overflow-anchor: none; 
         }
 
         body {
@@ -29,17 +27,33 @@
             line-height: 1.2; 
             background-color: #ffffff;
             color: #000;
-            margin: var(--margin) var(--margin) 0 var(--margin);
-            overflow-y: scroll; 
-            /* Disattiva l'ancoraggio nativo del browser che causa i salti incontrollati su smartphone */
-            overflow-anchor: none; 
+            
+            /* BLOCCA LA PAGINA RADICE: l'unica cosa che scorre sarà il main-content */
+            overflow: hidden; 
+        }
+
+        /* --- IL VERO CONTENITORE DI SCORRIMENTO (ADDIO BUG SAFARI) --- */
+        #main-content {
+            /* 100dvh si adatta perfettamente alla URL bar che appare/scompare */
+            height: calc(100dvh - var(--footer-height)); 
+            width: 100%;
+            padding: var(--margin);
+            padding-bottom: 0; 
+            
+            overflow-y: auto;
+            overflow-x: hidden;
+            -webkit-overflow-scrolling: touch; /* Scrolling fluido su iOS */
+            scroll-behavior: auto;
+        }
+
+        /* La calamita ora è sul contenitore */
+        #main-content.snap-scroll {
+            scroll-snap-type: y mandatory;
         }
 
         body.view-scroll { cursor: pointer; }
         body.view-scroll .photo-wrapper, 
         body.view-scroll footer { cursor: default; }
-
-        .wrapper { width: 100%; }
 
         /* GRIGLIA BASE */
         .grid-container {
@@ -48,8 +62,6 @@
             gap: var(--gutter);
             width: 100%;
         }
-
-        main { width: 100%; min-height: 100vh; }
 
         /* =========================================
            GRIGLIA FOTO (Grid & Scroll)
@@ -77,7 +89,7 @@
             display: block;
         }
 
-        /* --- EFFETTO ALONE QUADTONE (ORGANICO) --- */
+        /* --- EFFETTO ALONE QUADTONE --- */
         .tritone-overlay {
             position: absolute;
             top: 0; left: 0;
@@ -100,7 +112,6 @@
         /* --- STATO 2: SCROLL VIEW --- */
         body.view-scroll .photo-wrapper {
             grid-column: 1 / span 4; 
-            /* Calamita OBBLIGATORIA esattamente al CENTRO */
             scroll-snap-align: center; 
             scroll-snap-stop: always; 
         }
@@ -151,8 +162,16 @@
             
             body.view-scroll .photo-wrapper { 
                 grid-column: 1 / span 12; 
-                /* Riaffermiamo la calamita al centro in mobile per sicurezza */
+                
+                /* FIX CRUCIALE PER LA CALAMITA AL CENTRO SU SAFARI:
+                   Forziamo l'altezza dell'immagine a non superare MAI l'area disponibile.
+                   Se supera l'area, Safari disabilita "center" e forza l'allineamento in alto! */
+                aspect-ratio: auto; 
+                height: calc(100dvh - var(--footer-height) - 40px); /* 40px di aria sopra e sotto */
+                margin: 20px 0;
+                
                 scroll-snap-align: center; 
+                scroll-snap-stop: always;
             }
             
             .about-text { grid-column: 1 / span 12; font-size: 14pt; }
@@ -189,10 +208,10 @@
         
         <div class="grid-container" id="about-section">
             <div class="about-text">
-                Ut la quam voles quiassequo te simet ad mos ius quiam iditatem non et, omnimus cillit, cus dolupide velliquis ate pelit dia naturit estiatiam rest, que ni aut alique ditatem quatectoria qui cuptae laborerro totatusam, arissit autem evernat aut dem il iniscias as que lab illorero velictem eri conseribusam quam enim nia nihita quod ut eveles arum quist int hil eostrumet hitatur rem velest quidelis esto es am saperae core conserspis nus inctotatur apel ilicia quam as quianda voluptatinte audaepratum cum harions edicilibus que net ut voluptat.
+               A collection of photos from a trip to Lanzarote with Hanna and both Alessandros (April 11–25). If you would like to use or share these images, please feel free to do so under the terms of the <a href="https://creativecommons.org/licenses/by/4.0/deed.en">Creative Commons Attribution (CC BY)</a>, ensuring proper credit is given.
                 <div class="mt-large">
-                    IG:@iamth_avid<br>
-                    E-MAIL:davidthiam1@gmail.com
+                    E-MAIL:<a href="mailto:davidthiam1@gmail.com">davidthiam1@gmail.com</a><br>
+                     IG: <a href="https://www.instagram.com/iamth_avid/">@iamth_avid</a>
                 </div>
             </div>
         </div>
@@ -268,7 +287,8 @@
             triggerActivity();
         });
 
-        window.addEventListener('scroll', () => {
+        // Ascolta lo scroll del NUOVO contenitore
+        document.getElementById('main-content').addEventListener('scroll', () => {
             if (window.innerWidth > 800) triggerActivity();
         });
 
@@ -336,35 +356,16 @@
         requestAnimationFrame(animationLoop);
 
         // ==========================================
-        // 1. GESTIONE SCROLL PERSONALIZZATO
-        // ==========================================
-        function scrollToCustomCenter(element, behavior = 'auto') {
-            // Ricalcolo sincrono dell'altezza per essere sicuri che la griglia si sia aggiornata
-            element.offsetHeight; 
-
-            const footerHeight = document.getElementById('app-footer').offsetHeight;
-            const visibleViewportHeight = window.innerHeight - footerHeight;
-            
-            const elementTop = element.getBoundingClientRect().top + window.scrollY;
-            const elementHeight = element.offsetHeight;
-            
-            const targetScrollY = elementTop - (visibleViewportHeight / 2) + (elementHeight / 2);
-            
-            window.scrollTo({
-                top: targetScrollY,
-                behavior: behavior
-            });
-        }
-
-        // ==========================================
-        // 2. GESTIONE UI FOOTER E TRANSIZIONI
+        // 1. GESTIONE UI FOOTER E GLOBALI
         // ==========================================
         const paletteContainer = document.getElementById('color-palette');
+        const mainContent = document.getElementById('main-content');
+        
         let lastHoveredData = null;
         let currentlyViewing = null; 
         
-        // VARIABILE CHIAVE: Blocca il sensore mentre cambiamo visuale
-        let isTransitioning = false;
+        // LA GABBIA DI SICUREZZA: Impedisce all'observer di interferire
+        let isTransitioning = false; 
 
         function updateFooterData(photoData) {
             if (document.body.classList.contains('view-about')) return;
@@ -397,45 +398,55 @@
         }
 
         // ==========================================
-        // 3. FUNZIONI DI APERTURA E CHIUSURA PROTETTE
+        // 2. FUNZIONI DI APERTURA / CHIUSURA ANTI-SAFARI
         // ==========================================
         function openPhotoFromGrid(wrapper) {
-            isTransitioning = true; // ACCECA il sensore di scroll
+            if (isTransitioning) return;
+            isTransitioning = true; // Chiude gli occhi all'Observer
             
-            document.documentElement.classList.remove('snap-scroll'); // Spegne la calamita
-            switchViewClass('scroll'); // Cambia la griglia in layout singolo
+            // 1. Spegni la calamita
+            mainContent.classList.remove('snap-scroll'); 
             
-            wrapper.offsetHeight; // Obbliga il browser a finire il ricalcolo grafico
+            // 2. Applica la visualizzazione
+            switchViewClass('scroll'); 
             
-            scrollToCustomCenter(wrapper, 'instant'); // Teletrasporto alla foto cliccata
-            currentlyViewing = wrapper; // Forza l'assegnazione globale
-            updateFooterData(wrapper.photoData);
-
-            // Riaccende sensore e calamita solo a operazione finita
+            // 3. Attendi un momento in modo che Safari (iOS) applichi i nuovi CSS e altezze
             setTimeout(() => {
-                document.documentElement.classList.add('snap-scroll');
-                isTransitioning = false; 
-            }, 100); 
+                
+                // Usa la funzione NATIVA del browser che è matematicamente perfetta per i container
+                wrapper.scrollIntoView({ behavior: 'instant', block: 'center' }); 
+                
+                currentlyViewing = wrapper; 
+                updateFooterData(wrapper.photoData);
+
+                // 4. Ritardo MASSICCIO (300ms) per essere sicuri che iOS non tiri indietro lo scorrimento
+                setTimeout(() => {
+                    mainContent.classList.add('snap-scroll');
+                    isTransitioning = false; 
+                }, 300); 
+                
+            }, 50); 
         }
 
         function closeToGrid(targetWrapper) {
-            isTransitioning = true; // ACCECA il sensore
+            if (isTransitioning) return;
+            isTransitioning = true; 
             
-            document.documentElement.classList.remove('snap-scroll');
+            mainContent.classList.remove('snap-scroll');
             switchViewClass('grid');
             
-            if (targetWrapper) {
-                targetWrapper.offsetHeight;
-                scrollToCustomCenter(targetWrapper, 'instant');
-            }
-
             setTimeout(() => {
-                isTransitioning = false;
-            }, 100);
+                if (targetWrapper) {
+                    targetWrapper.scrollIntoView({ behavior: 'instant', block: 'center' }); 
+                }
+                setTimeout(() => {
+                    isTransitioning = false;
+                }, 100);
+            }, 50);
         }
 
         // ==========================================
-        // 4. FETCH JSON E COSTRUZIONE GRIGLIA
+        // 3. FETCH JSON E COSTRUZIONE GRIGLIA
         // ==========================================
         fetch('portfolio_data.json')
             .then(response => response.json())
@@ -451,22 +462,23 @@
 
         function buildGallery(photoArray) {
             const galleryGrid = document.getElementById('gallery-grid');
-            
-            let lastTappedWrapper = null;
+            let lastTappedWrapper = null; 
             let lastTapTime = 0;
 
             const scrollObserver = new IntersectionObserver((entries) => {
-                // Se stiamo cambiando griglia tramite click, IGNORA lo scroll!
-                if (isTransitioning) return; 
-
+                // Selettore BLINDATO: Se in transizione ignora tutto.
+                if (isTransitioning || !document.body.classList.contains('view-scroll')) return; 
+                
                 entries.forEach(entry => {
-                    // Cerca il centro stretto (grazie al margin negativo)
-                    if (entry.isIntersecting && document.body.classList.contains('view-scroll')) {
+                    if (entry.isIntersecting) {
                         updateFooterData(entry.target.photoData);
                         currentlyViewing = entry.target;
                     }
                 });
-            }, { rootMargin: "-49% 0px -49% 0px" });
+            }, { 
+                root: mainContent, // L'observer ora guarda il contenitore interno, non la finestra!
+                threshold: 0.6 
+            }); 
 
             photoArray.forEach(photoData => {
                 const wrapper = document.createElement('div');
@@ -489,7 +501,7 @@
                 // HOVER (Desktop)
                 wrapper.addEventListener('mouseenter', () => updateFooterData(wrapper.photoData));
 
-                // CLICK / TAP
+                // CLICK / TAP LOGIC
                 wrapper.addEventListener('click', (e) => {
                     e.stopPropagation(); 
                     if (document.body.classList.contains('view-scroll')) return;
@@ -500,18 +512,17 @@
                         const currentTime = new Date().getTime();
                         const tapLength = currentTime - lastTapTime;
                         
-                        // LOGICA DOPPIO TAP MOBILE: Se tocco la stessa foto due volte in meno di 400ms -> APRI
-                        if (tapLength > 0 && tapLength < 400 && lastTappedWrapper === wrapper) {
-                            openPhotoFromGrid(wrapper);
+                        // Mobile: apre se tocchi la stessa foto di prima (Select->Execute) 
+                        // OPPURE se fai un doppio tap rapido (meno di 400ms)
+                        if ((tapLength > 0 && tapLength < 400 && lastTappedWrapper === wrapper) || (lastTappedWrapper === wrapper)) {
+                            openPhotoFromGrid(wrapper); 
                         } else {
-                            // SINGOLO TAP MOBILE: Aggiorna dati e prepara l'eventuale doppio tap
-                            updateFooterData(wrapper.photoData);
+                            updateFooterData(wrapper.photoData); 
                             lastTappedWrapper = wrapper;
                         }
                         lastTapTime = currentTime;
                     } else {
-                        // LOGICA DESKTOP: Click singolo -> APRI
-                        openPhotoFromGrid(wrapper);
+                        openPhotoFromGrid(wrapper); // Desktop apre subito
                     }
                 });
 
@@ -524,24 +535,24 @@
         }
 
         // ==========================================
-        // 5. LOGICA SWITCH NAVIGAZIONE E CLICK FUORI
+        // 4. LOGICA SWITCH NAVIGAZIONE E CLICK FUORI
         // ==========================================
         const navGrid = document.getElementById('nav-grid');
         const navScroll = document.getElementById('nav-scroll');
         const navAbout = document.getElementById('nav-about');
 
-        // Modificata per cambiare solo classi base senza logica scroll
         function switchViewClass(viewName) {
             document.body.className = `view-${viewName}`;
+            
             document.querySelectorAll('.nav-btn').forEach(btn => btn.classList.remove('active-nav'));
             document.getElementById(`nav-${viewName}`).classList.add('active-nav');
             
             if (viewName === 'about') {
+                mainContent.classList.remove('snap-scroll');
                 document.querySelectorAll('.data-val').forEach(el => el.innerHTML = '&mdash;');
                 paletteContainer.innerHTML = '<div class="color-swatch" style="width: 100%; background-color: #000;"></div>';
-                window.scrollTo(0,0); 
+                mainContent.scrollTo(0,0); 
             }
-            adjustMainPadding();
         }
 
         navGrid.addEventListener('click', () => {
@@ -549,6 +560,7 @@
                 closeToGrid(currentlyViewing);
             } else {
                 switchViewClass('grid');
+                mainContent.classList.remove('snap-scroll');
             }
         });
 
@@ -557,15 +569,13 @@
                 openPhotoFromGrid(currentlyViewing);
             } else {
                 switchViewClass('scroll');
-                document.documentElement.classList.add('snap-scroll');
+                setTimeout(() => mainContent.classList.add('snap-scroll'), 300);
             }
         });
         
-        navAbout.addEventListener('click', () => {
-            document.documentElement.classList.remove('snap-scroll');
-            switchViewClass('about');
-        });
+        navAbout.addEventListener('click', () => switchViewClass('about'));
 
+        // CLICK FUORI = RITORNO ALLA GRID
         document.addEventListener('click', (e) => {
             if (document.body.classList.contains('view-scroll')) {
                 if (!e.target.closest('.photo-wrapper') && !e.target.closest('footer')) {
@@ -575,16 +585,20 @@
         });
 
         // ==========================================
-        // 6. CALCOLO SPAZIO INFERIORE DINAMICO
+        // 5. GESTIONE CSS VARIABILI DINAMICHE
         // ==========================================
         function adjustMainPadding() {
             const footerHeight = document.getElementById('app-footer').offsetHeight;
-            document.getElementById('main-content').style.paddingBottom = footerHeight + 'px';
             document.documentElement.style.setProperty('--footer-height', footerHeight + 'px');
         }
 
         window.addEventListener('load', adjustMainPadding);
         window.addEventListener('resize', adjustMainPadding);
+        
+        // Listener per iOS URL Bar
+        if (window.visualViewport) {
+            window.visualViewport.addEventListener('resize', adjustMainPadding);
+        }
 
     </script>
 </body>
