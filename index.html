@@ -15,31 +15,31 @@
 
         /* Uccide ogni ancoraggio nativo dei browser mobili */
         *, *::before, *::after {
-            box-sizing: border-box; 
-            margin: 0; 
+            box-sizing: border-box;
+            margin: 0;
             padding: 0;
-            overflow-anchor: none; 
+            overflow-anchor: none;
         }
 
         body {
             font-family: "Courier New", Courier, monospace;
             font-size: var(--font-size);
-            line-height: 1.2; 
+            line-height: 1.2;
             background-color: #ffffff;
             color: #000;
-            
+
             /* BLOCCA LA PAGINA RADICE: l'unica cosa che scorre sarà il main-content */
-            overflow: hidden; 
+            overflow: hidden;
         }
 
         /* --- IL VERO CONTENITORE DI SCORRIMENTO (ADDIO BUG SAFARI) --- */
         #main-content {
             /* 100dvh si adatta perfettamente alla URL bar che appare/scompare */
-            height: calc(100dvh - var(--footer-height)); 
+            height: calc(100dvh - var(--footer-height));
             width: 100%;
             padding: var(--margin);
-            padding-bottom: 0; 
-            
+            padding-bottom: 0;
+
             overflow-y: auto;
             overflow-x: hidden;
             -webkit-overflow-scrolling: touch; /* Scrolling fluido su iOS */
@@ -52,7 +52,7 @@
         }
 
         body.view-scroll { cursor: pointer; }
-        body.view-scroll .photo-wrapper, 
+        body.view-scroll .photo-wrapper,
         body.view-scroll footer { cursor: default; }
 
         /* GRIGLIA BASE */
@@ -76,16 +76,16 @@
         .photo-wrapper {
             width: 100%;
             aspect-ratio: 4 / 6;
-            background-color: #f4f4f4; 
+            background-color: #f4f4f4;
             position: relative;
-            overflow: hidden; 
-            -webkit-tap-highlight-color: transparent; 
+            overflow: hidden;
+            -webkit-tap-highlight-color: transparent;
         }
 
         .photo-img {
             width: 100%;
             height: 100%;
-            object-fit: cover; 
+            object-fit: cover;
             display: block;
         }
 
@@ -94,35 +94,35 @@
             position: absolute;
             top: 0; left: 0;
             filter: url(#tritone-map);
-            opacity: var(--final-opacity, 0); 
-            pointer-events: none; 
+            opacity: var(--final-opacity, 0);
+            pointer-events: none;
             z-index: 2;
         }
 
         /* --- STATO 1: GRID VIEW --- */
         body.view-grid .photo-wrapper {
-            grid-column: span 1; 
+            grid-column: span 1;
             cursor: zoom-in;
         }
-        
-        body.view-grid .photo-wrapper:hover .photo-img:not(.tritone-overlay) { 
-            opacity: 0.8; 
+
+        body.view-grid .photo-wrapper:hover .photo-img:not(.tritone-overlay) {
+            opacity: 0.8;
         }
 
         /* --- STATO 2: SCROLL VIEW --- */
         body.view-scroll .photo-wrapper {
-            grid-column: 1 / span 4; 
-            scroll-snap-align: center; 
-            scroll-snap-stop: always; 
+            grid-column: 1 / span 4;
+            scroll-snap-align: center;
+            scroll-snap-stop: always;
         }
 
         /* --- STATO 3: ABOUT VIEW --- */
         #about-section { display: none; }
 
         .about-text {
-            grid-column: 1 / span 6; 
+            grid-column: 1 / span 6;
             font-size: 18pt;
-            line-height: 1; 
+            line-height: 1;
         }
 
         body.view-about #about-section { display: grid; }
@@ -135,7 +135,7 @@
             position: fixed;
             bottom: 0;
             left: 0;
-            width: 100%; 
+            width: 100%;
             background-color: #ffffff;
             padding: 10px var(--margin);
             z-index: 100;
@@ -151,7 +151,7 @@
         .active-nav { text-decoration: underline; }
 
         .color-row { display: flex; width: 100%; height: 0.72em; height: 1cap; margin-top: 2px; }
-        .color-swatch { height: 100%; transition: width 0.3s ease; } 
+        .color-swatch { height: 100%; transition: width 0.3s ease; }
         .mt-large { margin-top: 2em; }
 
         /* =========================================
@@ -159,21 +159,21 @@
            ========================================= */
         @media (max-width: 800px) {
             body.view-grid .photo-wrapper { grid-column: span 2; }
-            
-            body.view-scroll .photo-wrapper { 
-                grid-column: 1 / span 12; 
-                
+
+            body.view-scroll .photo-wrapper {
+                grid-column: 1 / span 12;
+
                 /* FIX CRUCIALE PER LA CALAMITA AL CENTRO SU SAFARI:
                    Forziamo l'altezza dell'immagine a non superare MAI l'area disponibile.
                    Se supera l'area, Safari disabilita "center" e forza l'allineamento in alto! */
-                aspect-ratio: auto; 
+                aspect-ratio: auto;
                 height: calc(100dvh - var(--footer-height) - 40px); /* 40px di aria sopra e sotto */
                 margin: 20px 0;
-                
-                scroll-snap-align: center; 
+
+                scroll-snap-align: center;
                 scroll-snap-stop: always;
             }
-            
+
             .about-text { grid-column: 1 / span 12; font-size: 14pt; }
 
             footer .grid-container { row-gap: 15px; }
@@ -183,7 +183,7 @@
             .info-grid span { display: inline; }
             .info-grid .data-val::after { content: '\A'; white-space: pre; }
             .empty-line { display: none; }
-            
+
             .nav-menu { flex-direction: row; justify-content: space-between; width: 100%; padding-top: 5px; }
 
             .tritone-overlay { display: none !important; }
@@ -205,14 +205,15 @@
     </svg>
 
     <main class="wrapper" id="main-content">
-        
+
         <div class="grid-container" id="about-section">
             <div class="about-text">
-               A collection of photos from a trip to Lanzarote with Hanna and both Alessandros (April 11–25). If you would like to use or share these images, please feel free to do so under the terms of the <a href="https://creativecommons.org/licenses/by/4.0/deed.en">Creative Commons Attribution (CC BY)</a>, ensuring proper credit is given.
+                <span id="about-body"></span>
                 <div class="mt-large">
                     E-MAIL: <a href="mailto:davidthiam1@gmail.com">davidthiam1@gmail.com</a><br>
                      IG: <a href="https://www.instagram.com/iamth_avid/">@iamth_avid</a>
                 </div>
+                <div class="mt-large" id="other-albums" hidden></div>
             </div>
         </div>
 
@@ -226,7 +227,7 @@
                 <div class="info-grid">
                     <span>File name:</span><span class="data-val" id="f-name">Loading...</span>
                     <span>Created:</span><span class="data-val" id="f-created">Loading...</span>
-                    <span>License:</span><span class="data-val" id="f-created"><a href="https://creativecommons.org/licenses/by/4.0/deed.en">CC BY 4.0</a></span>
+                    <span>License:</span><span class="data-val" id="f-license"><a href="https://creativecommons.org/licenses/by/4.0/deed.en">CC BY 4.0</a></span>
                 </div>
             </div>
 
@@ -360,6 +361,9 @@
         // ==========================================
         const paletteContainer = document.getElementById('color-palette');
         const mainContent = document.getElementById('main-content');
+        const galleryGrid = document.getElementById('gallery-grid');
+        const DASH = '—';
+        const LICENSE_LINK = document.getElementById('f-license').innerHTML;
         
         let lastHoveredData = null;
         let currentlyViewing = null; 
@@ -373,19 +377,21 @@
             
             lastHoveredData = photoData;
 
-            document.getElementById('f-name').innerText = photoData.filename;
-            document.getElementById('f-created').innerText = photoData.created;
-            document.getElementById('f-dimensions').innerText = photoData.dimensions;
-            document.getElementById('f-make').innerText = photoData.make;
-            document.getElementById('f-model').innerText = photoData.model;
-            document.getElementById('f-cspace').innerText = photoData.color_space;
-            document.getElementById('f-cprofile').innerText = photoData.color_profile;
-            document.getElementById('f-focal').innerText = photoData.focal_length;
-            document.getElementById('f-alpha').innerText = photoData.alpha_channel;
-            document.getElementById('f-metering').innerText = photoData.metering_mode;
-            document.getElementById('f-fnumber').innerText = photoData.f_number;
-            document.getElementById('f-exposure-prog').innerText = photoData.exposure_program;
-            document.getElementById('f-exposure-time').innerText = photoData.exposure_time;
+            const set = (id, value) => { document.getElementById(id).innerText = value || DASH; };
+            document.getElementById('f-license').innerHTML = LICENSE_LINK; // torna dopo la vista About
+            set('f-name', photoData.filename);
+            set('f-created', photoData.created);
+            set('f-dimensions', photoData.dimensions);
+            set('f-make', photoData.make);
+            set('f-model', photoData.model);
+            set('f-cspace', photoData.color_space);
+            set('f-cprofile', photoData.color_profile);
+            set('f-focal', photoData.focal_length);
+            set('f-alpha', photoData.alpha_channel);
+            set('f-metering', photoData.metering_mode);
+            set('f-fnumber', photoData.f_number);
+            set('f-exposure-prog', photoData.exposure_program);
+            set('f-exposure-time', photoData.exposure_time);
 
             paletteContainer.innerHTML = '';
             photoData.palette.forEach(item => {
@@ -446,26 +452,84 @@
         }
 
         // ==========================================
-        // 3. FETCH JSON E COSTRUZIONE GRIGLIA
+        // 3. DATI: albums.json + albums/<slug>/photos.json
         // ==========================================
-        fetch('portfolio_data.json')
-            .then(response => response.json())
-            .then(data => {
-                if (data && data.length > 0) {
-                    buildGallery(data);
-                }
-            })
-            .catch(error => {
-                console.error("Errore nel caricamento:", error);
-                document.getElementById('f-name').innerText = "Errore caricamento JSON";
-            });
+        const THUMB_EDGE = 640; // deve coincidere con THUMB_EDGE in scripts/album.mjs
 
-        function buildGallery(photoArray) {
-            const galleryGrid = document.getElementById('gallery-grid');
+        // Larghezza a cui viene mostrata la foto in ciascuna vista:
+        // il browser sceglie da solo tra miniatura e versione grande.
+        const SIZES = {
+            grid: '(max-width: 800px) 17vw, 9vw',
+            scroll: '(max-width: 800px) 100vw, 34vw'
+        };
+
+        const MONTHS = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+
+        let SITE = null;          // contenuto di albums.json
+        let currentAlbum = null;  // album mostrato
+        let scrollObserver = null;
+
+        // "2026-04-11T19:54" -> "11 April 2026 at 19:54"
+        function formatCreated(iso) {
+            if (!iso) return DASH;
+            const [d, t] = iso.split('T');
+            const [y, m, day] = d.split('-');
+            return `${+day} ${MONTHS[+m - 1]} ${y}${t ? ` at ${t.slice(0, 5)}` : ''}`;
+        }
+
+        // Record di photos.json -> oggetto usato dal footer (stessi nomi di prima)
+        function toPhotoData(p, slug) {
+            return {
+                id: p.id,
+                filename: p.name || p.id,
+                created: formatCreated(p.date),
+                dimensions: p.size,
+                make: p.make,
+                model: p.model,
+                color_space: p.colorSpace,
+                color_profile: p.profile,
+                focal_length: p.focal,
+                alpha_channel: p.alpha,
+                metering_mode: p.metering,
+                f_number: p.aperture,
+                exposure_program: p.program,
+                exposure_time: p.exposure,
+                palette: (p.palette || []).map(([colorStr, percent]) => ({ colorStr, percent })),
+                thumb: `albums/${slug}/thumb/${p.id}.webp`,
+                large: `albums/${slug}/large/${p.id}.webp`,
+                w: p.w,
+                thumbW: Math.round(p.w * Math.min(1, THUMB_EDGE / Math.max(p.w, p.h)))
+            };
+        }
+
+        const albumCache = new Map();
+        function loadAlbum(slug) {
+            if (!albumCache.has(slug)) {
+                const meta = SITE.albums.find(a => a.slug === slug);
+                const promise = fetch(`albums/${slug}/photos.json`)
+                    .then(response => { if (!response.ok) throw new Error(response.status); return response.json(); })
+                    .then(data => ({
+                        ...meta,
+                        photos: data.photos
+                            .map(p => ({ ...data.defaults, ...p }))
+                            .filter(p => !p.hidden)
+                            .map(p => toPhotoData(p, slug))
+                    }));
+                promise.catch(() => albumCache.delete(slug));
+                albumCache.set(slug, promise);
+            }
+            return albumCache.get(slug);
+        }
+
+        function buildGallery(album) {
+            if (scrollObserver) scrollObserver.disconnect();
+            galleryGrid.innerHTML = '';
+            currentAlbum = album;
+            document.title = `David Thiam©\u00a0${album.title}`; // con lo spazio non separabile, come prima
+
             let lastTappedWrapper = null; 
-            let lastTapTime = 0;
 
-            const scrollObserver = new IntersectionObserver((entries) => {
+            scrollObserver = new IntersectionObserver((entries) => {
                 // Selettore BLINDATO: Se in transizione ignora tutto.
                 if (isTransitioning || !document.body.classList.contains('view-scroll')) return; 
                 
@@ -473,6 +537,7 @@
                     if (entry.isIntersecting) {
                         updateFooterData(entry.target.photoData);
                         currentlyViewing = entry.target;
+                        setUrl(album.slug, entry.target.photoData.id, 'replace');
                     }
                 });
             }, { 
@@ -480,23 +545,24 @@
                 threshold: 0.6 
             }); 
 
-            photoArray.forEach(photoData => {
+            album.photos.forEach(photoData => {
                 const wrapper = document.createElement('div');
                 wrapper.className = 'photo-wrapper';
                 wrapper.photoData = photoData;
-                
-                const imgBase = new Image();
-                imgBase.className = 'photo-img';
-                imgBase.src = `imgs/${photoData.filename}`; 
-                imgBase.loading = "lazy"; 
-                
-                const imgTritone = new Image();
-                imgTritone.className = 'photo-img tritone-overlay';
-                imgTritone.src = `imgs/${photoData.filename}`; 
-                imgTritone.loading = "lazy"; 
+                wrapper.dataset.id = photoData.id;
 
-                wrapper.appendChild(imgBase);
-                wrapper.appendChild(imgTritone);
+                // Base + overlay quadtone: stessa immagine (miniatura in griglia, grande in Scroll)
+                ['photo-img', 'photo-img tritone-overlay'].forEach(cls => {
+                    const img = new Image();
+                    img.className = cls;
+                    img.alt = '';
+                    img.loading = 'lazy';
+                    img.decoding = 'async';
+                    img.sizes = SIZES.grid;
+                    img.srcset = `${photoData.thumb} ${photoData.thumbW}w, ${photoData.large} ${photoData.w}w`;
+                    img.src = photoData.thumb;
+                    wrapper.appendChild(img);
+                });
 
                 // HOVER (Desktop)
                 wrapper.addEventListener('mouseenter', () => updateFooterData(wrapper.photoData));
@@ -509,20 +575,15 @@
                     const isMobile = window.innerWidth <= 800;
 
                     if (isMobile) {
-                        const currentTime = new Date().getTime();
-                        const tapLength = currentTime - lastTapTime;
-                        
-                        // Mobile: apre se tocchi la stessa foto di prima (Select->Execute) 
-                        // OPPURE se fai un doppio tap rapido (meno di 400ms)
-                        if ((tapLength > 0 && tapLength < 400 && lastTappedWrapper === wrapper) || (lastTappedWrapper === wrapper)) {
-                            openPhotoFromGrid(wrapper); 
+                        // Mobile: il primo tap mostra i dati, il secondo sulla stessa foto la apre (Select->Execute)
+                        if (lastTappedWrapper === wrapper) {
+                            goPhoto(wrapper); 
                         } else {
                             updateFooterData(wrapper.photoData); 
                             lastTappedWrapper = wrapper;
                         }
-                        lastTapTime = currentTime;
                     } else {
-                        openPhotoFromGrid(wrapper); // Desktop apre subito
+                        goPhoto(wrapper); // Desktop apre subito
                     }
                 });
 
@@ -530,12 +591,114 @@
                 galleryGrid.appendChild(wrapper); 
             });
 
-            updateFooterData(photoArray[0]);
-            currentlyViewing = document.querySelector('.photo-wrapper');
+            mainContent.classList.remove('snap-scroll');
+            switchViewClass('grid');
+            mainContent.scrollTo(0, 0);
+
+            updateFooterData(album.photos[0]);
+            currentlyViewing = galleryGrid.querySelector('.photo-wrapper');
         }
 
         // ==========================================
-        // 4. LOGICA SWITCH NAVIGAZIONE E CLICK FUORI
+        // 4. INDIRIZZI
+        //    /                     -> primo album di albums.json (come il sito di prima)
+        //    #/iceland-2027        -> un altro album
+        //    #/iceland-2027/r0012  -> quella foto aperta in vista Scroll
+        // ==========================================
+        let pushedPhoto = false; // la vista Scroll è stata aperta con un passo nella cronologia
+        let routeToken = 0;
+        let routeRetry = null;
+
+        const defaultSlug = () => SITE.albums[0].slug;
+        const cleanUrl = () => location.pathname + location.search;
+
+        function parseHash() {
+            const parts = decodeURIComponent(location.hash.replace(/^#\/?/, '')).split('/').filter(Boolean);
+            return { slug: parts[0] || null, photo: parts[1] || null };
+        }
+
+        function setUrl(slug, photo, mode) {
+            const target = photo ? `#/${slug}/${photo}` : (slug === defaultSlug() ? cleanUrl() : `#/${slug}`);
+            const current = location.hash || cleanUrl();
+            if (target === current) return;
+            history[mode === 'push' ? 'pushState' : 'replaceState'](null, '', target);
+        }
+
+        async function route() {
+            if (isTransitioning) {
+                clearTimeout(routeRetry);
+                routeRetry = setTimeout(route, 400);
+                return;
+            }
+            const token = ++routeToken;
+            let { slug, photo } = parseHash();
+            if (!slug || !SITE.albums.some(a => a.slug === slug)) {
+                slug = defaultSlug();
+                photo = null;
+            }
+            if (!photo) setUrl(slug, null, 'replace'); // indirizzo pulito per l'album principale
+
+            let album;
+            try {
+                album = await loadAlbum(slug);
+            } catch (error) {
+                console.error("Errore nel caricamento:", error);
+                document.getElementById('f-name').innerText = "Errore caricamento JSON";
+                return;
+            }
+            if (token !== routeToken) return;
+
+            if (currentAlbum !== album) buildGallery(album);
+
+            const target = photo && galleryGrid.querySelector(`.photo-wrapper[data-id="${CSS.escape(photo)}"]`);
+            if (target) {
+                if (!document.body.classList.contains('view-scroll') || currentlyViewing !== target) {
+                    openPhotoFromGrid(target);
+                }
+            } else {
+                if (photo) setUrl(slug, null, 'replace');
+                pushedPhoto = false;
+                if (document.body.classList.contains('view-scroll')) closeToGrid(currentlyViewing);
+            }
+        }
+
+        // Apre una foto aggiungendo un passo alla cronologia: "indietro" torna alla griglia
+        function goPhoto(wrapper) {
+            if (isTransitioning || !currentAlbum) return;
+            setUrl(currentAlbum.slug, wrapper.photoData.id, 'push');
+            pushedPhoto = true;
+            openPhotoFromGrid(wrapper);
+        }
+
+        function goGrid() {
+            if (isTransitioning || !currentAlbum) return;
+            if (pushedPhoto) {
+                pushedPhoto = false;
+                history.back(); // -> route() -> closeToGrid
+                return;
+            }
+            setUrl(currentAlbum.slug, null, 'replace');
+            closeToGrid(currentlyViewing);
+        }
+
+        window.addEventListener('popstate', route);
+        window.addEventListener('hashchange', route);
+
+        fetch('albums.json')
+            .then(response => response.json())
+            .then(data => {
+                if (data && data.albums && data.albums.length > 0) {
+                    SITE = data;
+                    route();
+                }
+            })
+            .catch(error => {
+                console.error("Errore nel caricamento:", error);
+                document.getElementById('f-name').innerText = "Errore caricamento JSON";
+            });
+
+        // ==========================================
+        // 5. LOGICA SWITCH NAVIGAZIONE E CLICK FUORI
         // ==========================================
         const navGrid = document.getElementById('nav-grid');
         const navScroll = document.getElementById('nav-scroll');
@@ -546,8 +709,18 @@
             
             document.querySelectorAll('.nav-btn').forEach(btn => btn.classList.remove('active-nav'));
             document.getElementById(`nav-${viewName}`).classList.add('active-nav');
+
+            // Miniature in griglia, versione grande in Scroll
+            if (viewName !== 'about') {
+                galleryGrid.querySelectorAll('img').forEach(img => {
+                    if (img.sizes !== SIZES[viewName]) img.sizes = SIZES[viewName];
+                });
+            }
             
             if (viewName === 'about') {
+                const text = (currentAlbum && currentAlbum.about) || (SITE && SITE.site.about) || '';
+                document.getElementById('about-body').innerHTML = `${text} ${(SITE && SITE.site.license) || ''}`;
+                renderOtherAlbums();
                 mainContent.classList.remove('snap-scroll');
                 document.querySelectorAll('.data-val').forEach(el => el.innerHTML = '&mdash;');
                 paletteContainer.innerHTML = '<div class="color-swatch" style="width: 100%; background-color: #000;"></div>';
@@ -555,9 +728,26 @@
             }
         }
 
+        // Elenco degli altri album sotto i contatti: "(April 11–25) Lanzarote, Spain"
+        function renderOtherAlbums() {
+            const box = document.getElementById('other-albums');
+            const others = SITE ? SITE.albums.filter(a => !currentAlbum || a.slug !== currentAlbum.slug) : [];
+            box.hidden = others.length === 0;
+            box.innerHTML = '';
+            if (!others.length) return;
+            box.append('Other albums:', document.createElement('br'));
+            others.forEach((a, i) => {
+                const link = document.createElement('a');
+                link.href = `#/${a.slug}`;
+                link.textContent = `${a.dates ? `(${a.dates}) ` : ''}${a.place || a.title}`;
+                if (i > 0) box.append(document.createElement('br'));
+                box.append(link);
+            });
+        }
+
         navGrid.addEventListener('click', () => {
             if (document.body.classList.contains('view-scroll')) {
-                closeToGrid(currentlyViewing);
+                goGrid();
             } else {
                 switchViewClass('grid');
                 mainContent.classList.remove('snap-scroll');
@@ -566,7 +756,7 @@
 
         navScroll.addEventListener('click', () => {
             if (document.body.classList.contains('view-grid') && currentlyViewing) {
-                openPhotoFromGrid(currentlyViewing);
+                goPhoto(currentlyViewing);
             } else {
                 switchViewClass('scroll');
                 setTimeout(() => mainContent.classList.add('snap-scroll'), 300);
@@ -579,13 +769,13 @@
         document.addEventListener('click', (e) => {
             if (document.body.classList.contains('view-scroll')) {
                 if (!e.target.closest('.photo-wrapper') && !e.target.closest('footer')) {
-                    closeToGrid(currentlyViewing);
+                    goGrid();
                 }
             }
         });
 
         // ==========================================
-        // 5. GESTIONE CSS VARIABILI DINAMICHE
+        // 6. GESTIONE CSS VARIABILI DINAMICHE
         // ==========================================
         function adjustMainPadding() {
             const footerHeight = document.getElementById('app-footer').offsetHeight;

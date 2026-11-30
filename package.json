@@ -1,0 +1,13 @@
+{
+  "name": "postcards",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "album": "node scripts/album.mjs",
+    "dev": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "exifr": "^7.1.3",
+    "sharp": "^0.35.6"
+  }
+}
