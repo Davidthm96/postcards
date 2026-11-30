@@ -9,6 +9,10 @@
 //   --place     luogo per l'elenco "Other albums", es. "Lanzarote, Spain"
 //   --legacy    vecchio portfolio_data.json da cui prendere i metadati
 //               quando le immagini sorgente non hanno EXIF
+//   --exif-from cartella degli originali (es. la DCIM della scheda SD, anche con
+//               sottocartelle): se le foto della sorgente sono state compresse o
+//               esportate senza EXIF, i metadati vengono letti dall'originale con lo
+//               stesso nome. Le immagini pubblicate restano quelle della sorgente.
 //   --force     rigenera anche le foto già elaborate
 //   --prune     rimuove dall'album le foto che non sono più nella cartella
 //
@@ -59,7 +63,7 @@ const slug = typeof args.slug === 'string' ? slugify(args.slug) : null;
 
 if (!sourceDir || !slug) {
   console.log(`
-Uso:  npm run album -- <cartella-foto> --slug <slug> [--title "Titolo"] [--place "Luogo"] [--legacy file.json] [--force] [--prune]
+Uso:  npm run album -- <cartella-foto> --slug <slug> [--title "Titolo"] [--place "Luogo"] [--exif-from cartella-originali] [--legacy file.json] [--force] [--prune]
 
 Esempio:
   npm run album -- ~/Pictures/Export/Islanda --slug iceland-2027 --title "Postcards from Iceland" --place "Iceland"
@@ -221,7 +225,7 @@ function cleanLegacyPalette(list) {
 }
 
 // --- Elaborazione di una foto --------------------------------------------
-async function processPhoto(src, id, outDir, legacy, previous, force) {
+async function processPhoto(src, id, outDir, legacy, previous, force, original) {
   const large = path.join(outDir, 'large', `${id}.webp`);
   const thumb = path.join(outDir, 'thumb', `${id}.webp`);
   const srcTime = await mtime(src);
@@ -232,13 +236,16 @@ async function processPhoto(src, id, outDir, legacy, previous, force) {
   }
 
   const meta = await sharp(src).metadata();
-  const rotated = (meta.orientation || 1) >= 5;
-  const ow = rotated ? meta.height : meta.width;
-  const oh = rotated ? meta.width : meta.height;
+  // Dimensioni e EXIF dall'originale, se c'è; altrimenti dal file stesso
+  const metaSrc = original || src;
+  const om = original ? await sharp(original).metadata() : meta;
+  const rotated = (om.orientation || 1) >= 5;
+  const ow = rotated ? om.height : om.width;
+  const oh = rotated ? om.width : om.height;
 
   let tags = {};
   try {
-    tags = (await exifr.parse(src, {
+    tags = (await exifr.parse(metaSrc, {
       tiff: true, exif: true, icc: true, gps: false, xmp: false, iptc: false, jfif: false, ihdr: false,
       translateValues: false, reviveValues: false, mergeOutput: true,
     })) || {};
@@ -253,7 +260,7 @@ async function processPhoto(src, id, outDir, legacy, previous, force) {
     make: clean(tags.Make),
     model: clean(tags.Model),
     colorSpace: space,
-    profile: clean(tags.ProfileDescription),
+    profile: clean(tags.ProfileDescription) || (tags.ColorSpace === 1 ? 'sRGB IEC61966-2.1' : undefined),
     focal: fmtFocal(tags.FocalLength),
     aperture: fmtAperture(tags.FNumber),
     exposure: fmtExposure(tags.ExposureTime),
@@ -279,7 +286,7 @@ async function processPhoto(src, id, outDir, legacy, previous, force) {
     alpha: clean(L.alpha_channel),
   };
 
-  const record = { id, name: clean(L.filename) || path.basename(src), w: 0, h: 0 };
+  const record = { id, name: clean(L.filename) || path.basename(original || src), w: 0, h: 0 };
   for (const k of Object.keys(fromFile)) record[k] = fromLegacy[k] ?? fromFile[k];
 
   // Le immagini pubblicate non contengono metadati (niente GPS, niente EXIF)
@@ -296,8 +303,9 @@ async function processPhoto(src, id, outDir, legacy, previous, force) {
   // Album migrato: tiene la palette di prima; altrimenti la calcola dall'immagine già in sRGB
   record.palette = cleanLegacyPalette(L.palette) || await computePalette(large);
 
-  // Conserva i campi aggiunti a mano (caption, hidden, ...)
-  if (previous) for (const [k, v] of Object.entries(previous)) if (!(k in record) || record[k] === undefined) record[k] = v;
+  // Conserva i campi aggiunti a mano (hidden, ...), non i vecchi dati tecnici
+  const generated = new Set([...Object.keys(fromFile), 'id', 'name', 'w', 'h', 'palette']);
+  if (previous) for (const [k, v] of Object.entries(previous)) if (!generated.has(k)) record[k] = v;
 
   return { record, skipped: false };
 }
@@ -348,17 +356,35 @@ async function main() {
     console.log(`Metadati legacy: ${legacyMap.size} voci da ${args.legacy}`);
   }
 
-  const files = (await fs.readdir(sourceDir))
-    .filter(f => !f.startsWith('.') && SOURCE_EXT.has(path.extname(f).toLowerCase()))
-    .sort();
+  const isImage = f => !f.startsWith('.') && SOURCE_EXT.has(path.extname(f).toLowerCase());
+  const idOf = f => slugify(path.parse(f).name) || 'photo';
+  const files = (await fs.readdir(sourceDir)).filter(isImage).sort().map(f => path.join(sourceDir, f));
+
+  // Originali per i metadati: cerca nella cartella indicata e nelle sue sottocartelle
+  const originals = new Map();
+  if (typeof args['exif-from'] === 'string') {
+    const walk = async dir => {
+      for (const e of await fs.readdir(dir, { withFileTypes: true })) {
+        if (e.name.startsWith('.')) continue;
+        const full = path.join(dir, e.name);
+        if (e.isDirectory()) await walk(full);
+        else if (isImage(e.name) && !originals.has(idOf(e.name))) originals.set(idOf(e.name), full);
+      }
+    };
+    await walk(path.resolve(args['exif-from']));
+    const matched = files.filter(f => originals.has(idOf(f))).length;
+    console.log(`Originali in ${args['exif-from']}: ${matched}/${files.length} foto trovate.`);
+    const missing = files.filter(f => !originals.has(idOf(f))).map(f => path.basename(f));
+    if (missing.length) console.log(`  Senza originale (metadati dal file stesso): ${missing.join(', ')}`);
+  }
   if (!files.length) throw new Error('Nessuna immagine trovata nella cartella (jpg, png, tif, webp, heic).');
 
   const used = new Set();
   const jobs = files.map(f => {
-    let id = slugify(path.parse(f).name) || 'photo';
+    let id = idOf(f);
     while (used.has(id)) id += '-b';
     used.add(id);
-    return { src: path.join(sourceDir, f), id, legacy: legacyMap.get(f.toLowerCase()) };
+    return { src: f, id, legacy: legacyMap.get(path.basename(f).toLowerCase()), original: originals.get(idOf(f)) };
   });
 
   console.log(`Album "${slug}": ${jobs.length} immagini da ${sourceDir}`);
@@ -366,7 +392,7 @@ async function main() {
   const failed = [];
   const results = await pool(jobs, CONCURRENCY, async job => {
     try {
-      const r = await processPhoto(job.src, job.id, outDir, job.legacy, prevById.get(job.id), !!args.force);
+      const r = await processPhoto(job.src, job.id, outDir, job.legacy, prevById.get(job.id), !!args.force, job.original);
       if (r.skipped) skipped++;
       done++;
       if (process.stdout.isTTY) process.stdout.write(`\r  ${done}/${jobs.length}  ${job.id.padEnd(24)}`);
