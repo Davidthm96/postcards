@@ -1,5 +1,6 @@
 {
   "version": 1,
+  "halo": ["#698dab","#ae855f"],
   "defaults": {
     "make": "RICOH IMAGING COMPANY, LTD.",
     "model": "RICOH GR IIIx HDF",

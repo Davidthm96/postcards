@@ -28,6 +28,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 import exifr from 'exifr';
+import { computeHalo } from './halo.mjs';
 
 // --- Impostazioni --------------------------------------------------------
 const LARGE_EDGE = 1620;   // lato lungo delle immagini in vista Scroll
@@ -420,7 +421,9 @@ async function main() {
 
   const all = [...byId.values()].sort((a, b) => (a.date || '').localeCompare(b.date || '') || a.id.localeCompare(b.id));
   const { defaults, photos } = hoistDefaults(all);
-  await writeJSON(photosFile, { version: 1, defaults, photos });
+  // I due colori dell'alone: i più saturi e presenti nelle foto dell'album
+  const halo = await computeHalo(all.filter(p => !p.hidden).map(p => path.join(outDir, 'thumb', `${p.id}.webp`)));
+  await writeJSON(photosFile, { version: 1, halo, defaults, photos });
 
   // Aggiorna l'indice degli album
   const index = await readJSON(INDEX_FILE, {
@@ -445,6 +448,7 @@ async function main() {
   await writeJSON(INDEX_FILE, index);
 
   console.log(`Fatto: ${results.filter(Boolean).length - skipped} elaborate, ${skipped} invariate, ${all.length} foto nell'album.`);
+  console.log(`Alone: ${halo.join('  ')}${entry.halo ? `  (in uso quelli scritti in albums.json: ${entry.halo.join('  ')})` : ''}`);
   if (failed.length) console.log(`\nNon elaborate (${failed.length}):\n  ` + failed.join('\n  '));
 }
 

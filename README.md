@@ -53,6 +53,22 @@ I nuovi album vengono aggiunti in fondo ad `albums.json`, e l'elenco "Other albu
 - **Nascondere una foto senza cancellarla**: in `photos.json` aggiungi `"hidden": true` al suo record. Lo script conserva i campi che aggiungi a mano.
 - **Rigenerare tutto** (es. dopo aver cambiato qualità o dimensioni in cima a `album.mjs`): aggiungi `--force`. Senza, le foto già elaborate vengono saltate.
 
+## Alone colorato
+
+L'alone che compare quando il mouse sta fermo va dal bianco al nero passando per due colori, diversi per ogni album: lo script sceglie i due colori più saturi e più presenti nelle foto, con tinte distanti tra loro almeno 60°. Vengono ricalcolati da soli ogni volta che lanci `npm run album`. Per ricalcolarli su tutti gli album senza rielaborare le foto:
+
+```
+npm run halo
+```
+
+Per sceglierli a mano, aggiungi `halo` alla voce dell'album in `albums.json`, con il colore più scuro per primo. Hanno la precedenza su quelli calcolati:
+
+```
+"halo": ["#a04b48", "#949b4a"]
+```
+
+(questi sono il rosso e il verde originali).
+
 ## photos.json
 
 I valori uguali in tutte le foto (fotocamera, profilo colore…) stanno una volta sola in `defaults`; ogni foto contiene solo ciò che cambia. La palette è una lista `[colore, percentuale]` ordinata dal più scuro al più chiaro, con percentuali che sommano sempre a 100. Per Lanzarote sono state tenute le palette di prima (ripulite dai valori non validi); per gli album nuovi vengono calcolate nello stesso stile (colori sulla griglia #101010, #806040…).

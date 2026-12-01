@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "album": "node scripts/album.mjs",
+    "halo": "node scripts/halo.mjs",
     "dev": "node scripts/serve.mjs"
   },
   "dependencies": {

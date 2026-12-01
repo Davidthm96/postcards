@@ -282,7 +282,9 @@
         let globalEffectOpacity = 0; 
         const HALO_RADIUS = 500; 
 
-        window.addEventListener('mousemove', (e) => {
+        // Solo mouse: su iPhone un tap non deve contare come "hover"
+        window.addEventListener('pointermove', (e) => {
+            if (e.pointerType !== 'mouse') return;
             lastMouseX = e.clientX;
             lastMouseY = e.clientY;
             triggerActivity();
@@ -510,6 +512,7 @@
                     .then(response => { if (!response.ok) throw new Error(response.status); return response.json(); })
                     .then(data => ({
                         ...meta,
+                        halo: meta.halo || data.halo || null,
                         photos: data.photos
                             .map(p => ({ ...data.defaults, ...p }))
                             .filter(p => !p.hidden)
@@ -521,10 +524,26 @@
             return albumCache.get(slug);
         }
 
+        // Alone: bianco -> colore 1 -> colore 2 -> nero. I due colori cambiano con l'album.
+        const haloFuncs = ['R', 'G', 'B'].map(c => document.querySelector(`#tritone-map feFunc${c}`));
+        const HALO_ORIGINAL = haloFuncs.map(f => f.getAttribute('tableValues'));
+        function applyHalo(colors) {
+            haloFuncs.forEach((f, ch) => {
+                const stops = HALO_ORIGINAL[ch].split(' ');
+                if (Array.isArray(colors) && colors.length === 2) {
+                    colors.forEach((hex, i) => {
+                        stops[i + 1] = (parseInt(hex.slice(1 + ch * 2, 3 + ch * 2), 16) / 255).toFixed(3);
+                    });
+                }
+                f.setAttribute('tableValues', stops.join(' '));
+            });
+        }
+
         function buildGallery(album) {
             if (scrollObserver) scrollObserver.disconnect();
             galleryGrid.innerHTML = '';
             currentAlbum = album;
+            applyHalo(album.halo);
             document.title = `David Thiam©\u00a0${album.title}`; // con lo spazio non separabile, come prima
 
             let lastTappedWrapper = null; 
@@ -564,8 +583,11 @@
                     wrapper.appendChild(img);
                 });
 
-                // HOVER (Desktop)
-                wrapper.addEventListener('mouseenter', () => updateFooterData(wrapper.photoData));
+                // HOVER (solo Desktop: su iPhone l'hover al primo tap bloccava il click,
+                // e servivano 3 tap invece di 2 per aprire la foto)
+                wrapper.addEventListener('pointerenter', (e) => {
+                    if (e.pointerType === 'mouse') updateFooterData(wrapper.photoData);
+                });
 
                 // CLICK / TAP LOGIC
                 wrapper.addEventListener('click', (e) => {
