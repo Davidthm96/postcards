@@ -1,5 +1,7 @@
 {
   "site": {
+    "url": "https://davidthm96.github.io/postcards/",
+    "previewImages": false,
     "about": "",
     "license": "If you would like to use or share these images, please feel free to do so under the terms of the <a href=\"https://creativecommons.org/licenses/by/4.0/deed.en\">Creative Commons Attribution (CC BY)</a>, ensuring proper credit is given."
   },

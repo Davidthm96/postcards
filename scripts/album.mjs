@@ -29,6 +29,7 @@ import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
 import exifr from 'exifr';
 import { computeHalo } from './halo.mjs';
+import { generatePages } from './pages.mjs';
 
 // --- Impostazioni --------------------------------------------------------
 const LARGE_EDGE = 1620;   // lato lungo delle immagini in vista Scroll
@@ -450,6 +451,12 @@ async function main() {
   console.log(`Fatto: ${results.filter(Boolean).length - skipped} elaborate, ${skipped} invariate, ${all.length} foto nell'album.`);
   console.log(`Alone: ${halo.join('  ')}${entry.halo ? `  (in uso quelli scritti in albums.json: ${entry.halo.join('  ')})` : ''}`);
   if (failed.length) console.log(`\nNon elaborate (${failed.length}):\n  ` + failed.join('\n  '));
+
+  // Pagine e immagini per le anteprime di WhatsApp & co.
+  try {
+    await generatePages({ quiet: true });
+    if (index.site?.url) console.log(`Link da condividere: ${index.site.url.replace(/\/?$/, '/')}${slug}/`);
+  } catch (e) { console.log(`Anteprime non generate: ${e.message}`); }
 }
 
 main().catch(e => { console.error('\nErrore:', e.message); process.exit(1); });

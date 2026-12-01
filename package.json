@@ -5,6 +5,7 @@
   "scripts": {
     "album": "node scripts/album.mjs",
     "halo": "node scripts/halo.mjs",
+    "pages": "node scripts/pages.mjs",
     "dev": "node scripts/serve.mjs"
   },
   "dependencies": {

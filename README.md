@@ -75,9 +75,22 @@ I valori uguali in tutte le foto (fotocamera, profilo colore…) stanno una volt
 
 Le immagini pubblicate non contengono metadati: GPS ed EXIF restano solo negli originali.
 
+## Condividere un album
+
+Le app come WhatsApp o iMessage non eseguono il JavaScript del sito e ignorano la parte dopo `#`. Per questo ogni album ha una sua pagina da condividere, con titolo e descrizione. Chi la apre finisce subito nell'album.
+
+Per ora le anteprime sono solo testo (`"previewImages": false` in `"site"`). Con `true` compare anche un'immagine con tre foto dell'album affiancate; un singolo album si può accendere o spegnere con `"previewImage": true` o `false` nella sua voce.
+
+- `https://davidthm96.github.io/postcards/` per il sito
+- `https://davidthm96.github.io/postcards/thanksgiving-2026/` per un album (lo slug con la barra finale)
+
+Pagine e immagini si aggiornano da sole con `npm run album` e `npm run dev`, oppure a mano con `npm run pages`. Titolo e descrizione vengono da `albums.json`. Con le immagini accese, per scegliere le tre foto aggiungi alla voce dell'album, per esempio, `"share": ["r0004433", "r0004571", "r0004602"]`.
+
+Se in `albums.json` cambi l'indirizzo del sito (`"url"` dentro `"site"`), rilancia `npm run pages`. WhatsApp tiene in memoria le anteprime già viste: se un link mostra ancora quella vecchia, aggiungi `?1` in fondo.
+
 ## Link
 
-- `…/Postcards_From_Lanzarote/` apre il primo album di `albums.json` (oggi Lanzarote), esattamente come prima
+- `…/postcards/` apre il primo album di `albums.json` (oggi Lanzarote)
 - `…/#/iceland-2027` apre un altro album
 - `…/#/lanzarote-2026/r0002045` apre direttamente quella foto in vista Scroll (l'indirizzo si aggiorna mentre scorri, quindi puoi copiarlo e condividerlo; "indietro" riporta alla griglia)
 
